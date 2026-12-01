@@ -1,0 +1,9 @@
+﻿Task_Scenario,Property,ADMITTED,CONDITION_MISMATCH,INSUFFICIENT_EVIDENCE,MISSING_DATA,PERFORMANCE_DISQUALIFIED
+常压沸点对比 (101.325±5 kPa),Boiling_Point,9,0,0,0,0
+"室温蒸气压对比 (25±5 C, 仅实验值)",Vapor_Pressure,7,1,1,0,0
+"高温蒸气压对比 (118±5 C, 动态温度窗口)",Vapor_Pressure,1,7,1,0,0
+"严格闭杯闪点准入 (Closed_Cup, 冻结倒挂冲突)",Flash_Point,5,3,1,0,0
+"严格开杯闪点准入 (Open_Cup, 冻结倒挂冲突)",Flash_Point,5,3,1,0,0
+室温黏度对比 (25±5 C),Viscosity,5,1,1,2,0
+"高温黏度对比 (70±5 C, 动态温度窗口)",Viscosity,1,5,1,2,0
+标准DSC/TGA起始热分解温度,Decomposition_Temperature,0,0,1,8,0

@@ -1,0 +1,78 @@
+﻿Molecule_ID,Measurement_Object,Property_Name,Raw_Value,Raw_Unit,Uncertainty,Uncertainty_Type,Replicate_Count,Pressure_kPa,Measurement_Condition,Data_Type,Source_ID,External_Record_ID,Record_Verification_Status,Validation_Note,Temperature_C,Test_Method
+MOL_0003,Pure_Molecule,Boiling_Point,363.5,K,0.4,Range,9,101.325,"Normal boiling point, NIST evaluated average of 9 values",Experimental,SRC_NIST_SRD69,NIST_C616386_Tboil_AVG,Verified,NIST WebBook 多文献评估值,,
+MOL_0003,Pure_Molecule,Boiling_Point,90.5,C,,,,101.325,1 atm,Experimental,SRC_NLM_HSDB,HSDB_6928,Verified,HSDB 独立记录并存,,
+MOL_0003,Pure_Molecule,Melting_Point,267.55,K,0.5,Range,,,"Biltz, Fischer, et al., 1930 (TRC uncertainty 0.5 K)",Experimental,SRC_NIST_SRD69,NIST_C616386_Biltz1930,Verified,NIST 收录早期相变值 (-5.6 C)，与现代高纯样品值独立并存,,
+MOL_0003,Pure_Molecule,Melting_Point,4.6,C,,,,101.325,"Battery-grade anhydrous DMC, 1 atm",Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,Xu 2004 电池级无水 DMC 熔点,,
+MOL_0003,Pure_Molecule,Vapor_Pressure,55.364,mmHg,,,,,25 C,Experimental,SRC_NLM_HSDB,HSDB_6928,Verified,25 C 饱和蒸气压,25.0,
+MOL_0003,Pure_Molecule,Vapor_Pressure,7.4,kPa,,,,,25 C,Experimental,SRC_ILO_ICSC,ICSC_1080,Verified,ILO-ICSC 1080 独立核对值,25.0,
+MOL_0003,Pure_Molecule,Flash_Point,14.0,C,,,,101.325,Closed cup,Experimental,SRC_NLM_HSDB,HSDB_6928_CC,Verified,闭杯闪点,,Closed_Cup
+MOL_0003,Pure_Molecule,Flash_Point,18.0,C,,,,101.325,Open cup,Experimental,SRC_NLM_HSDB,HSDB_6928_OC,Verified,开杯闪点（与闭杯闪点独立保留）,,Open_Cup
+MOL_0003,Pure_Molecule,Dielectric_Constant,3.107,dimensionless,,,,,25 C,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,链状碳酸酯低介电基准值,25.0,Capacitance_Permittivity
+MOL_0003,Pure_Molecule,Viscosity,0.664,mPa*s,,,,,20 C,Experimental,SRC_NLM_HSDB,HSDB_6928,Verified,20 C 动力黏度,20.0,
+MOL_0003,Pure_Molecule,Viscosity,0.59,cP,,,,,20 C (Table 1),Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,Xu 2004 黏度基准值,20.0,
+MOL_0004,Pure_Molecule,Boiling_Point,358.0,K,1.0,Range,11,101.325,NIST evaluated average of 11 values,Experimental,SRC_NIST_SRD69,NIST_C110714_Tboil_AVG,Verified,NIST 11篇文献综合沸点 (84.85 C),,
+MOL_0004,Pure_Molecule,Boiling_Point,84.0,C,,,,101.325,1 atm,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,Xu 2004 沸点记录,,
+MOL_0004,Pure_Molecule,Melting_Point,203.94,K,0.1,Range,,,"Guanquan, Ott, et al., 1986 (TRC)",Experimental,SRC_NIST_SRD69,NIST_C110714_Guanquan1986,Verified,NIST 精密量热熔点 (-69.21 C),,
+MOL_0004,Pure_Molecule,Melting_Point,-58.0,C,,,,,1 atm (HSDB notes -71 C also reported),Experimental,SRC_NLM_HSDB,HSDB_73,Verified,HSDB 与 ICSC 常用工程熔点值,,
+MOL_0004,Pure_Molecule,Vapor_Pressure,48.0,mmHg,,,,,20 C,Experimental,SRC_NLM_HSDB,HSDB_73,Verified,20 C 蒸气压,20.0,
+MOL_0004,Pure_Molecule,Flash_Point,-2.0,C,,,,101.325,29 F (-2 C) Closed Cup,Experimental,SRC_NLM_HSDB,HSDB_73,Verified,高度易燃低闪点醚类基准,,Closed_Cup
+MOL_0004,Pure_Molecule,Heat_Of_Combustion,-2623.6,kJ/mol,1.5,Range,,,"Steele, Chirico, et al., 1996 (liquid standard state)",Experimental,SRC_NIST_SRD69,NIST_C110714_Steele1996,Verified,NIST 液态标准摩尔燃烧焓,25.0,Rotating_Bomb_Calorimetry_Ccr
+MOL_0004,Pure_Molecule,Dielectric_Constant,7.20,dimensionless,,,,,25 C,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,DME 相对介电常数,25.0,
+MOL_0004,Pure_Molecule,Viscosity,0.46,cP,,,,,25 C,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,DME 低黏度特性基准,25.0,
+MOL_0006,Pure_Molecule,Boiling_Point,198.0,C,,,,101.325,760 mmHg,Experimental,SRC_NLM_HSDB,HSDB_2560,Verified,常压沸点,,
+MOL_0006,Pure_Molecule,Boiling_Point,180.5,F,0.5,Range,,1.4665,180-181 F at 11 mmHg reduced pressure,Experimental,SRC_NLM_HSDB,HSDB_2560_11mmHg,Verified,减压沸点 (11 mmHg = 1.4665 kPa -> 82.5 C)，展示不同压力条件独立保留,,
+MOL_0006,Pure_Molecule,Flash_Point,221.0,F,,,,101.325,221 F Open Cup,Experimental,SRC_NLM_HSDB,HSDB_2560,Verified,开杯闪点换算为 105.0 C（注：CAMEO中误植为388 F的熔点已人工甄别剔除，熔点保持缺失）,,Open_Cup
+MOL_0006,Pure_Molecule,Vapor_Pressure,0.31,mmHg,,,,,25 C (Haz-Map secondary entry),Experimental,SRC_SEC_UNCHECKED,HazMap_DEEP_VP,Pending_Verification,二级数据库条目未列原始文献，标记 Pending_Verification 暂不入正式筛选,25.0,
+MOL_0011,Pure_Molecule,Boiling_Point,516.7,K,,,,98.7,0.987 bar (Aldrich 1990),Experimental,SRC_NIST_SRD69,NIST_C96491_Aldrich1990,Verified,NIST 记录 (243.55 C @ 98.7 kPa),,
+MOL_0011,Pure_Molecule,Boiling_Point,248.0,C,,,,101.325,760 mmHg,Experimental,SRC_NLM_HSDB,HSDB_6803,Verified,常压标准沸点,,
+MOL_0011,Pure_Molecule,Melting_Point,309.47,K,0.004,Range,,,"Marsh, 1987 (TRC calibration standard)",Experimental,SRC_NIST_SRD69,NIST_C96491_Marsh1987,Verified,NIST 高精度三相点基准 (36.32 C),,Triple_Point_Cell
+MOL_0011,Pure_Molecule,Melting_Point,36.4,C,,,,101.325,1 atm,Experimental,SRC_NLM_HSDB,HSDB_6803,Verified,HSDB 与 Xu 2004 一致熔点值,,
+MOL_0011,Pure_Molecule,Vapor_Pressure,0.0098,mmHg,,,,,25 C,Experimental,SRC_NLM_HSDB,HSDB_6803,Verified,25 C 极低挥发度蒸气压,25.0,
+MOL_0011,Pure_Molecule,Flash_Point,143.0,C,,,,101.325,290 F (143 C) Open Cup,Experimental,SRC_NLM_HSDB,HSDB_6803,Verified,HSDB 开杯闪点,,Open_Cup
+MOL_0011,Pure_Molecule,Flash_Point,160.0,C,,,,101.325,Table 1 flash point,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,Xu 2004 综述闪点记录,,Closed_Cup
+MOL_0011,Pure_Molecule,Decomposition_Temperature,200.0,C,,,,,Dry pure ester slowly decomposes at 200-250 C,Experimental,SRC_NLM_HSDB,HSDB_6803_Stability,Verified,无水纯 EC 缓慢热分解起始区间下限,,Thermal_Decomposition_Onset
+MOL_0011,Pure_Molecule,Heat_Of_Combustion,-1069.3,kJ/mol,2.1,Range,,,"Choi and Joncich, 1971 (liquid state)",Experimental,SRC_NIST_SRD69,NIST_C96491_Choi1971,Verified,NIST 液态标准摩尔燃烧焓,25.0,Bomb_Calorimetry_Ccb_Liquid
+MOL_0011,Pure_Molecule,Dielectric_Constant,89.78,dimensionless,,,,,40 C (above melting point),Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,40 C 液态 EC 超高介电常数基准,40.0,
+MOL_0011,Pure_Molecule,Viscosity,1.90,cP,,,,,40 C liquid,Experimental,SRC_XU_2004,DOI:10.1021/cr030203g_Table1,Verified,40 C 液态 EC 动力黏度,40.0,
+MOL_0013,Pure_Molecule,Boiling_Point,197.2,C,,,,101.325,760 mmHg,Experimental,SRC_NLM_HSDB,HSDB_5090,Verified,HSDB 与 ICSC 0686 完全一致,,
+MOL_0013,Pure_Molecule,Melting_Point,-46.0,C,,,,101.325,1 atm,Experimental,SRC_NLM_HSDB,HSDB_5090,Verified,HSDB 与 ICSC 0686 完全一致,,
+MOL_0013,Pure_Molecule,Vapor_Pressure,0.85,mmHg,,,,,25 C,Experimental,SRC_NLM_HSDB,HSDB_5090,Verified,25 C 蒸气压,25.0,
+MOL_0013,Pure_Molecule,Vapor_Pressure,0.11,kPa,,,,,20 C,Experimental,SRC_ILO_ICSC,ICSC_0686,Verified,20 C 蒸气压独立记录,20.0,
+MOL_0013,Pure_Molecule,Flash_Point,150.0,C,,,,101.325,150 C (302 F) Closed cup,Experimental,SRC_NLM_HSDB,HSDB_5090,Verified,HSDB 闭杯闪点,,Closed_Cup
+MOL_0013,Pure_Molecule,Flash_Point,107.0,C,,,,101.325,ICSC card value (cup method not specified),Experimental,SRC_ILO_ICSC,ICSC_0686,Verified,ILO-ICSC 0686 独立闪点记录（与 150 C 并存供差异核查）,,
+MOL_0013,Pure_Molecule,Dielectric_Constant,21.3,dimensionless,,,,,Secondary citation (~20-25 C),Experimental,SRC_SEC_UNCHECKED,Queue_TMP_Dielectric,Pending_Verification,待核对 Wang 2001 / Riddick 原文页码后转为 Verified,25.0,
+MOL_0013,Pure_Molecule,Viscosity,2.23,mPa*s,,,,,Secondary citation (~20-25 C),Experimental,SRC_SEC_UNCHECKED,Queue_TMP_Viscosity,Pending_Verification,待核对原始测定温度与文献出处,25.0,
+MOL_0014,Pure_Molecule,Boiling_Point,489.0,K,2.0,Range,,101.325,"Haertel, 1985 (TRC)",Experimental,SRC_NIST_SRD69,NIST_C78400_Haertel1985,Verified,NIST 评估沸点 (215.85 C),,
+MOL_0014,Pure_Molecule,Boiling_Point,215.5,C,,,,101.325,760 mmHg,Experimental,SRC_NLM_HSDB,HSDB_2561,Verified,HSDB 常压沸点,,
+MOL_0014,Pure_Molecule,Melting_Point,-56.4,C,,,,101.325,1 atm,Experimental,SRC_NLM_HSDB,HSDB_2561,Verified,HSDB 熔点记录,,
+MOL_0014,Pure_Molecule,Vapor_Pressure,0.39,mmHg,,,,,25 C,Experimental,SRC_NLM_HSDB,HSDB_2561,Verified,25 C 蒸气压,25.0,
+MOL_0014,Pure_Molecule,Vapor_Pressure,20.0,Pa,,,,,20 C,Experimental,SRC_ILO_ICSC,ICSC_1730,Verified,Pa 自动换算为 0.02 kPa (20 C),20.0,
+MOL_0014,Pure_Molecule,Flash_Point,240.0,F,,,,101.325,240 F (115 C) Open cup,Experimental,SRC_NLM_HSDB,HSDB_2561,Verified,HSDB 开杯闪点,,Open_Cup
+MOL_0014,Pure_Molecule,Dielectric_Constant,13.20,dimensionless,,,,,Liquid pure TEP (HSDB monograph 2561),Experimental,SRC_NLM_HSDB,HSDB_2561_Dielectric,Verified,HSDB 实测介电常数（注：HSDB中黏度1.46 cSt为运动黏度，未混入动力黏度列）,20.0,
+MOL_0015,Pure_Molecule,Boiling_Point,561.2,K,0.5,Range,,101.325,"Tripathi, RajaRam, et al., 1975 (TRC)",Experimental,SRC_NIST_SRD69,NIST_C126330_Tripathi1975,Verified,NIST 精密沸点 (288.05 C),,
+MOL_0015,Pure_Molecule,Boiling_Point,285.0,C,,,,101.325,760 mmHg (slight decomp near bp noted in literature),Experimental,SRC_NLM_HSDB,HSDB_122,Verified,HSDB 常压沸点,,
+MOL_0015,Pure_Molecule,Melting_Point,301.61,K,0.1,Range,,,"Jannelli and Pansini, 1985 (TRC)",Experimental,SRC_NIST_SRD69,NIST_C126330_Jannelli1985,Verified,NIST 熔点 (28.46 C，接近室温),,
+MOL_0015,Pure_Molecule,Vapor_Pressure,5.0,mmHg,,,,,118 C,Experimental,SRC_NLM_HSDB,HSDB_122_118C,Verified,118 C 高温实测蒸气压,118.0,
+MOL_0015,Pure_Molecule,Vapor_Pressure,0.0062,mmHg,,,,,27.6 C (/Extrapolated/ in HSDB),Predicted,SRC_NLM_HSDB,HSDB_122_Extrap,Verified,HSDB 原文注明外推值(/Extrapolated/)，严格标记为 Predicted 避免冒充实测值,27.6,Extrapolated_Vapor_Pressure
+MOL_0015,Pure_Molecule,Flash_Point,177.0,C,,,,101.325,177 C (350 F) Open Cup,Experimental,SRC_NLM_HSDB,HSDB_122,Verified,高闪点砜类溶剂记录,,Open_Cup
+MOL_0015,Pure_Molecule,Dielectric_Constant,43.3,dimensionless,,,,,30 C liquid phase (above Tfus 28.5 C),Experimental,SRC_NLM_HSDB,HSDB_122_Dielectric,Verified,30 C 液态环丁砜介电常数,30.0,
+MOL_0015,Pure_Molecule,Viscosity,10.34,cP,,,,,30 C liquid phase,Experimental,SRC_NLM_HSDB,HSDB_122_Viscosity,Verified,30 C 液态环丁砜高黏度实测值,30.0,
+MOL_0016,Pure_Molecule,Boiling_Point,435.15,K,,,,101.325,TRC 1982 / Weast & Grasselli 1989 (435.2 K),Experimental,SRC_NIST_SRD69,NIST_C111966_TRC1982,Verified,NIST 标准沸点 (162.0 C),,
+MOL_0016,Pure_Molecule,Melting_Point,209.1,K,0.2,Range,,,"Beaumont, Clegg, et al., 1966 (TRC)",Experimental,SRC_NIST_SRD69,NIST_C111966_Beaumont1966,Verified,NIST 量热熔点 (-64.05 C),,
+MOL_0016,Pure_Molecule,Melting_Point,-68.0,C,,,,101.325,1 atm,Experimental,SRC_ILO_ICSC,ICSC_1357,Verified,ILO-ICSC 与 HSDB 熔点记录,,
+MOL_0016,Pure_Molecule,Vapor_Pressure,0.33,kPa,,,,,20 C,Experimental,SRC_ILO_ICSC,ICSC_1357,Verified,20 C 蒸气压,20.0,
+MOL_0016,Pure_Molecule,Flash_Point,153.0,F,,,,101.325,153 F (67 C) Closed Cup,Experimental,SRC_NLM_HSDB,HSDB_72,Verified,HSDB 闭杯闪点 (67.22 C),,Closed_Cup
+MOL_0016,Pure_Molecule,Flash_Point,51.0,C,,,,101.325,51 C c.c.,Experimental,SRC_ILO_ICSC,ICSC_1357,Verified,ICSC 闭杯闪点（与 HSDB 67.2 C 独立并存供极差核查）,,Closed_Cup
+MOL_0016,Pure_Molecule,Heat_Of_Combustion,-3805.5,kJ/mol,0.9,Range,,,"Gutner, Lebedeva, et al., 1980 (liquid)",Experimental,SRC_NIST_SRD69,NIST_C111966_Gutner1980,Verified,NIST 液态标准摩尔燃烧焓,25.0,Bomb_Calorimetry_Ccb
+MOL_0016,Pure_Molecule,Viscosity,1.089,cP,,,,,20 C,Experimental,SRC_NLM_HSDB,HSDB_72,Verified,20 C 动力黏度,20.0,
+MOL_0016,Pure_Molecule,Dielectric_Constant,7.3,dimensionless,,,,,Secondary citation (20 C),Experimental,SRC_SEC_UNCHECKED,Queue_Diglyme_Dielectric,Pending_Verification,待核对原始手册页码,20.0,
+MOL_0017,Pure_Molecule,Boiling_Point,568.2,K,,,,101.325,"Weast and Grasselli, 1989 (CRC / NIST)",Experimental,SRC_NIST_SRD69,NIST_C111693_Weast1989,Verified,NIST 常压沸点 (295.05 C),,
+MOL_0017,Pure_Molecule,Melting_Point,275.0,K,1.0,Range,8,,NIST evaluated average of 8 values,Experimental,SRC_NIST_SRD69,NIST_C111693_Tfus_AVG,Verified,NIST 8篇文献平均熔点 (1.85 C),,
+MOL_0017,Pure_Molecule,Vapor_Pressure,0.00068,mmHg,,,,,6.8e-4 mmHg at 25 C,Experimental,SRC_NLM_HSDB,HSDB_627,Verified,25 C 极低挥发度蒸气压,25.0,
+MOL_0017,Pure_Molecule,Vapor_Pressure,0.3,Pa,,,,,0.3 Pa at 20 C,Experimental,SRC_ILO_ICSC,ICSC_0211,Verified,ILO-ICSC 20 C 蒸气压,20.0,
+MOL_0017,Pure_Molecule,Flash_Point,200.0,F,,,,101.325,200 F (93 C) Open Cup,Experimental,SRC_NLM_HSDB,HSDB_627_OC,Verified,HSDB / NIOSH 开杯闪点 (93.33 C),,Open_Cup
+MOL_0017,Pure_Molecule,Flash_Point,159.0,C,,,,101.325,159 C c.c.,Experimental,SRC_ILO_ICSC,ICSC_0211_CC,Verified,ILO-ICSC 闭杯闪点（与 HSDB 93 C 开杯值显著差异，双记录完整保留）,,Closed_Cup
+MOL_0017,Pure_Molecule,Viscosity,9.1,cP,,,,,20 C,Experimental,SRC_NLM_HSDB,HSDB_627_20C,Verified,20 C 实测动力黏度,20.0,
+MOL_0017,Pure_Molecule,Viscosity,2.6,cP,,,,,70 C,Experimental,SRC_NLM_HSDB,HSDB_627_70C,Verified,70 C 高温动力黏度（展示黏度随温度变化的多记录保留）,70.0,
+MOL_0017,Pure_Molecule,Heat_Of_Combustion,-40.4,MJ/kg,,,,,-40.4e6 J/kg (HSDB 627),Experimental,SRC_NLM_HSDB,HSDB_627_Comb,Pending_Verification,热力学交叉校验存疑：由NIST液态生成焓(+84.9 kJ/mol)推算理论燃烧热约33.2 MJ/kg，与40.4 MJ/kg有偏差，置为Pending_Verification,,
+MOL_0017,Pure_Molecule,Dielectric_Constant,30.0,dimensionless,,,,,Secondary citation (25 C),Experimental,SRC_SEC_UNCHECKED,Queue_ADN_Dielectric,Pending_Verification,待核对原始测定文献页码,25.0,

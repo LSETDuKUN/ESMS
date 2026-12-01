@@ -1,0 +1,13 @@
+﻿Property_ID,Test_Record_ID,Molecule_ID,Molecule_Name_Input,InChIKey,Property_Name,Raw_Value,Raw_Unit,Standard_Value,Standard_Unit,Measurement_Condition,Data_Type,Source_ID,Source_DOI,Missing_Flag,Validation_Note
+PROP_001,T001,MOL_0001,Ethanol,LFQSCWFLJHTTHZ-UHFFFAOYSA-N,Boiling_Point,78.37,C,78.37,C,1 atm,Experimental,SRC_001,,False,标准摄氏度实验值
+PROP_002,T002,MOL_0002,Propylene carbonate,RUOJZAUFBMNUDX-UHFFFAOYSA-N,Boiling_Point,242.0,C,242.0,C,1 atm,Experimental,SRC_001,,False,环状碳酸酯基准沸点记录
+PROP_003,T002,MOL_0002,Propylene carbonate,RUOJZAUFBMNUDX-UHFFFAOYSA-N,Flash_Point,132.0,C,132.0,C,Closed cup,Experimental,SRC_002,,False,闭杯闪点记录
+PROP_004,T010,MOL_0008,Succinonitrile,IAHFWCOBPZCAEA-UHFFFAOYSA-N,Boiling_Point,539.15,K,266.0,C,101.325 kPa,Experimental,SRC_001,,False,开尔文(K)自动换算为摄氏度(C)并保留原始值
+PROP_005,T010,MOL_0008,Succinonitrile,IAHFWCOBPZCAEA-UHFFFAOYSA-N,Flash_Point,,,,C,Closed cup,Experimental,SRC_001,,True,缺失实验闪点：严禁自动编造或填充预测值
+PROP_006,T011,MOL_0009,Dimethyl sulfone,HHVIBTZHLRERCL-UHFFFAOYSA-N,Boiling_Point,238.0,C,238.0,C,1 atm,Experimental,SRC_001,,False,同一分子同一性质记录1：NIST实验值
+PROP_007,T011,MOL_0009,Dimethyl sulfone,HHVIBTZHLRERCL-UHFFFAOYSA-N,Boiling_Point,237.5,C,237.5,C,1 atm (distillation),Experimental,SRC_003,10.1000/mock.electrolyte.2026.001,False,同一分子同一性质记录2：独立文献实验值并存
+PROP_008,T011,MOL_0009,Dimethyl sulfone,HHVIBTZHLRERCL-UHFFFAOYSA-N,Boiling_Point,244.2,C,244.2,C,Group contribution estimate,Predicted,SRC_004,,False,同一分子同一性质记录3：模型预测值明确区分
+PROP_009,T011,MOL_0009,Dimethyl sulfone,HHVIBTZHLRERCL-UHFFFAOYSA-N,Dipole_Moment,4.44,Debye,4.44,Debye,Gas phase B3LYP/6-311++G**,Calculated,SRC_005,,False,量化计算值明确标记为Calculated及计算级别
+PROP_010,T012,MOL_0010,"2,2,2-Trifluoroethanol",RHQDFWAXVIIEBN-UHFFFAOYSA-N,Boiling_Point,165.2,F,74.0,C,1 atm,Experimental,SRC_002,,False,华氏度(F)换算为摄氏度(C)测试
+PROP_011,T012,MOL_0010,"2,2,2-Trifluoroethanol",RHQDFWAXVIIEBN-UHFFFAOYSA-N,Vapor_Pressure,70.0,mmHg,9.3326,kPa,25 C,Experimental,SRC_001,,False,压力单位 mmHg 换算为 kPa 测试
+PROP_012,T012,MOL_0010,"2,2,2-Trifluoroethanol",RHQDFWAXVIIEBN-UHFFFAOYSA-N,Oxidation_Stability,,,,,Pt vs Li/Li+ (1M salt),Experimental,SRC_003,10.1000/mock.electrolyte.2026.001,True,缺失电化学窗口：标记证据不足/缺失而不自动填充

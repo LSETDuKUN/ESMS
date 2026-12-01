@@ -1,0 +1,14 @@
+﻿Metric,MISSING_DATA,INSUFFICIENT_EVIDENCE,CONDITION_MISMATCH,ADMITTED,Eligible_Entities,Coverage
+flame_retardant / Decomposition_Temperature,14,1,0,0,15,0.0
+flame_retardant / Self_Extinguishing_Time,15,0,0,0,15,0.0
+high_temperature / Decomposition_Temperature,14,1,0,0,15,0.0
+high_voltage / Donor_Number,15,0,0,0,15,0.0
+high_voltage / Oxidation_Stability,2,0,0,0,2,0.0
+flame_retardant / Heat_Of_Combustion,11,1,0,3,15,0.2
+high_voltage / Dielectric_Constant,7,3,1,4,15,0.26666666666666666
+flame_retardant / Flash_Point,4,3,3,5,15,0.3333333333333333
+high_temperature / Viscosity,8,1,1,5,15,0.3333333333333333
+flame_retardant / Vapor_Pressure,6,1,1,7,15,0.4666666666666667
+high_temperature / Melting_Point,7,1,0,7,15,0.4666666666666667
+high_temperature / Vapor_Pressure,6,1,1,7,15,0.4666666666666667
+high_temperature / Boiling_Point,3,3,0,9,15,0.6

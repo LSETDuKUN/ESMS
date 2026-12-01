@@ -1,0 +1,12 @@
+﻿Method,Descriptor_A,Descriptor_B,Coefficient,N
+pearson,Molecular_Weight,Exact_Mass,0.9999995927754075,15
+pearson,Molecular_Weight,Heavy_Atom_Count,0.9482909102792105,15
+pearson,Molecular_Weight,RDKit_VdW_Volume_3D,0.9533470463848468,15
+pearson,Exact_Mass,Heavy_Atom_Count,0.9484212887954874,15
+pearson,Exact_Mass,RDKit_VdW_Volume_3D,0.9534092213511792,15
+pearson,Rotatable_Bonds,RDKit_VdW_Volume_3D,0.9163219554777143,15
+pearson,Heavy_Atom_Count,RDKit_VdW_Volume_3D,0.9720627598045777,15
+spearman,Molecular_Weight,Exact_Mass,1.0,15
+spearman,Molecular_Weight,RDKit_VdW_Volume_3D,0.9178571428571428,15
+spearman,Exact_Mass,RDKit_VdW_Volume_3D,0.9178571428571428,15
+spearman,Heavy_Atom_Count,RDKit_VdW_Volume_3D,0.9381077484343427,15

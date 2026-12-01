@@ -1,0 +1,12 @@
+﻿Feature,Scaled_Column,Method,Valid_Count,Missing_Count,Mean,Std_Pop,Median,IQR,Min,Max,Zero_Variance_Flag,Outlier_Count,Outlier_Molecule_IDs
+Molecular_Weight,Z_Molecular_Weight,StandardScaler,17,0,107.169471,32.831246,100.039,32.067,46.069,182.156,False,0,
+TPSA,Z_TPSA,StandardScaler,17,0,33.057647,9.574323,35.53,9.23,18.46,47.58,False,0,
+HBD,Z_HBD,StandardScaler,17,0,0.117647,0.32219,0.0,0.0,0.0,1.0,False,0,
+HBA,Z_HBA,StandardScaler,17,0,2.470588,0.848365,2.0,1.0,1.0,4.0,False,0,
+RDKit_Crippen_LogP,Z_RDKit_Crippen_LogP,StandardScaler,17,0,0.689524,0.728145,0.541,0.8387,-0.3392,2.2724,False,0,
+Rotatable_Bonds,Z_Rotatable_Bonds,StandardScaler,17,0,1.764706,2.129054,1.0,3.0,0.0,6.0,False,0,
+Heavy_Atom_Count,Z_Heavy_Atom_Count,StandardScaler,17,0,6.882353,1.9061,6.0,2.0,3.0,11.0,False,0,
+Ring_Count,Z_Ring_Count,StandardScaler,17,0,0.235294,0.424183,0.0,0.0,0.0,1.0,False,0,
+Aromatic_Ring_Count,Z_Aromatic_Ring_Count,StandardScaler,17,0,0.0,0.0,0.0,0.0,0.0,0.0,True,0,
+Fraction_Csp3,Z_Fraction_Csp3,StandardScaler,17,0,0.870594,0.165136,1.0,0.25,0.5,1.0,False,0,
+Bertz_CT,Z_Bertz_CT,StandardScaler,17,0,66.684118,36.509715,62.07,49.25,2.75,133.07,False,0,

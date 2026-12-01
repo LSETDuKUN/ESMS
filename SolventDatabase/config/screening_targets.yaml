@@ -1,0 +1,25 @@
+flame_retardant:
+  scope: 闪点反映点燃条件，自熄时间描述指定试验下每克样品的熄灭时间。两者均不足以判定电池热安全。
+  metrics:
+    Flash_Point: {direction: max, method: Closed_Cup, methods: [Closed_Cup, Open_Cup]}
+    Heat_Of_Combustion: {direction: min_abs}
+    Self_Extinguishing_Time: {direction: min, method_required: true, mass_normalized: true}
+    Vapor_Pressure: {direction: min, temperature: 25}
+    Decomposition_Temperature: {direction: max, methods: [DSC_Onset, TGA_Onset], method: DSC_Onset}
+high_temperature:
+  scope: 纯物质的相变、挥发和流动数据仅支持对应条件下的比较。高沸点不足以证明高温电化学稳定性。
+  metrics:
+    Decomposition_Temperature: {direction: max, methods: [DSC_Onset, TGA_Onset], method: DSC_Onset}
+    Vapor_Pressure: {direction: min, temperature: 25}
+    Viscosity: {direction: min, temperature: 25}
+    Boiling_Point: {direction: max, pressure: 101.325}
+    Melting_Point: {direction: min}
+high_voltage:
+  scope: 氧化稳定性需要同体系电化学证据。计算指标只作辅助，锂金属负极兼容性需独立验证。
+  metrics:
+    Oxidation_Stability: {direction: max, object: Electrode_Interface, electrochemical: true, temperature: 25}
+    Ionization_Potential: {direction: max, type: Calculated, method_required: true}
+    HOMO: {direction: min, type: Calculated, method_required: true}
+    Dielectric_Constant: {direction: describe, temperature: 25}
+    Donor_Number: {direction: describe}
+    Li_Binding_Energy: {direction: describe, type: Calculated, method_required: true}

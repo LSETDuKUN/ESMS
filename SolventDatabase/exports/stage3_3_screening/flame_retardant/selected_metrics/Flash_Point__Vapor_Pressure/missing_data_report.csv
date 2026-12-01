@@ -1,0 +1,11 @@
+﻿Entity_ID,Property_Name,Status,Code,Numeric_Value,Property_ID,Source_ID,Evidence_Grade,Cohort,Temperature_C,Pressure_kPa,Standard_Unit,Outcome,Unresolved_Conflict
+MOL_0005,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0007,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0009,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0012,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0002,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0005,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0007,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0008,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0009,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False
+MOL_0012,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False

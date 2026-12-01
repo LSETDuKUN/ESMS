@@ -1,0 +1,7 @@
+﻿Property_ID,Molecule_ID,Property_Name,Standard_Value,Data_Type,Temperature_C,Pressure_kPa,Test_Method,Current_Screening_Eligible,Strict_Baseline_Eligible,High_Temp_Mode_Eligible,High_Voltage_Mode_Eligible,Reason_For_Change
+PROP_044,MOL_0011,Decomposition_Temperature,200.0 C,Experimental,,,Thermal_Decomposition_Onset,False,True,True,True,
+PROP_053,MOL_0013,Flash_Point,107.0 C,Experimental,,101.325,,True,False,False,True,闪点未明确区分闭杯/开杯方法 (Test_Method='')，不可直接混同比较
+PROP_066,MOL_0015,Vapor_Pressure,0.666612 kPa,Experimental,118.0,,,True,False,True,False,"Vapor_Pressure 测量温度 (118.0 C) 超出当前模式可比温区 [15.0, 45.0] C"
+PROP_084,MOL_0017,Flash_Point,93.3333 C,Experimental,,101.325,Open_Cup,False,True,True,True,
+PROP_085,MOL_0017,Flash_Point,159.0 C,Experimental,,101.325,Closed_Cup,False,True,True,True,
+PROP_087,MOL_0017,Viscosity,2.6 mPa*s,Experimental,70.0,,,True,False,True,False,"Viscosity 测量温度 (70.0 C) 超出当前模式可比温区 [15.0, 45.0] C"

@@ -1,0 +1,90 @@
+﻿CSV_Line,Property_ID,Column_Count_OK,Missing_Flag,External_Record_ID_Present,Issues
+2,PROP_001,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+3,PROP_002,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+4,PROP_003,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+5,PROP_004,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+6,PROP_005,True,True,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+7,PROP_006,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+8,PROP_007,True,False,False,External_Record_ID 为空 (当前状态=Mock_Excluded)
+9,PROP_008,True,False,False,External_Record_ID 为空 (当前状态=Mock_Excluded)
+10,PROP_009,True,False,False,External_Record_ID 为空 (当前状态=Mock_Excluded)
+11,PROP_010,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+12,PROP_011,True,False,False,External_Record_ID 为空 (当前状态=Test_Sample_Only)
+13,PROP_012,True,True,False,External_Record_ID 为空 (当前状态=Mock_Excluded)
+14,PROP_013,True,False,True,OK
+15,PROP_014,True,False,True,OK
+16,PROP_015,True,False,True,OK
+17,PROP_016,True,False,True,OK
+18,PROP_017,True,False,True,OK
+19,PROP_018,True,False,True,OK
+20,PROP_019,True,False,True,OK
+21,PROP_020,True,False,True,OK
+22,PROP_021,True,False,True,OK
+23,PROP_022,True,False,True,OK
+24,PROP_023,True,False,True,OK
+25,PROP_024,True,False,True,OK
+26,PROP_025,True,False,True,OK
+27,PROP_026,True,False,True,OK
+28,PROP_027,True,False,True,OK
+29,PROP_028,True,False,True,OK
+30,PROP_029,True,False,True,OK
+31,PROP_030,True,False,True,OK
+32,PROP_031,True,False,True,OK
+33,PROP_032,True,False,True,OK
+34,PROP_033,True,False,True,OK
+35,PROP_034,True,False,True,OK
+36,PROP_035,True,False,True,OK
+37,PROP_036,True,False,True,OK
+38,PROP_037,True,False,True,OK
+39,PROP_038,True,False,True,OK
+40,PROP_039,True,False,True,OK
+41,PROP_040,True,False,True,OK
+42,PROP_041,True,False,True,OK
+43,PROP_042,True,False,True,OK
+44,PROP_043,True,False,True,OK
+45,PROP_044,True,False,True,OK
+46,PROP_045,True,False,True,OK
+47,PROP_046,True,False,True,OK
+48,PROP_047,True,False,True,OK
+49,PROP_048,True,False,True,OK
+50,PROP_049,True,False,True,OK
+51,PROP_050,True,False,True,OK
+52,PROP_051,True,False,True,OK
+53,PROP_052,True,False,True,OK
+54,PROP_053,True,False,True,OK
+55,PROP_054,True,False,True,OK
+56,PROP_055,True,False,True,OK
+57,PROP_056,True,False,True,OK
+58,PROP_057,True,False,True,OK
+59,PROP_058,True,False,True,OK
+60,PROP_059,True,False,True,OK
+61,PROP_060,True,False,True,OK
+62,PROP_061,True,False,True,OK
+63,PROP_062,True,False,True,OK
+64,PROP_063,True,False,True,OK
+65,PROP_064,True,False,True,OK
+66,PROP_065,True,False,True,OK
+67,PROP_066,True,False,True,OK
+68,PROP_067,True,False,True,OK
+69,PROP_068,True,False,True,OK
+70,PROP_069,True,False,True,OK
+71,PROP_070,True,False,True,OK
+72,PROP_071,True,False,True,OK
+73,PROP_072,True,False,True,OK
+74,PROP_073,True,False,True,OK
+75,PROP_074,True,False,True,OK
+76,PROP_075,True,False,True,OK
+77,PROP_076,True,False,True,OK
+78,PROP_077,True,False,True,OK
+79,PROP_078,True,False,True,OK
+80,PROP_079,True,False,True,OK
+81,PROP_080,True,False,True,OK
+82,PROP_081,True,False,True,OK
+83,PROP_082,True,False,True,OK
+84,PROP_083,True,False,True,OK
+85,PROP_084,True,False,True,OK
+86,PROP_085,True,False,True,OK
+87,PROP_086,True,False,True,OK
+88,PROP_087,True,False,True,OK
+89,PROP_088,True,False,True,OK
+90,PROP_089,True,False,True,OK

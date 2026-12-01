@@ -1,0 +1,9 @@
+﻿Candidate_ID,Name,Aliases,CAS,SMILES,Preferred_CID,Category,Target_Tags,Priority,Notes
+CAND_001,Ethylene carbonate,EC,96-49-1,,,Carbonate_Ester,Baseline_Reference; High_Voltage,High,商业电解液高介电环状碳酸酯基准
+CAND_002,Diethyl carbonate,DEC,105-58-8,,,Carbonate_Ester,Baseline_Reference,High,商业电解液链状碳酸酯基准
+CAND_003,Trimethyl phosphate,TMP,512-56-1,,,Phosphate_Ester,Flame_Retardant; High_Temperature,High,磷酸酯类阻燃方向参照分子（可核对RDKit_Crippen_LogP与实验值差异）
+CAND_004,Triethyl phosphate,TEP,78-40-0,,,Phosphate_Ester,Flame_Retardant; High_Temperature,High,与TMP对比烷基链长度影响
+CAND_005,Sulfolane,TMS; Tetramethylene sulfone,126-33-0,,,Sulfone,High_Voltage; High_Temperature,Medium,环状砜类耐高压与耐高温参照
+CAND_006,"1,2-Dimethoxyethane",DME,110-71-4,,,Ether,Baseline_Reference,High,用于验证与本地库已有MOL_0004自动查重归并
+CAND_007,Diglyme,DEGDME; Bis(2-methoxyethyl) ether,111-96-6,,,Ether,Baseline_Reference; High_Temperature,Medium,二乙二醇二甲醚（与DME比较链长与沸点差异）
+CAND_008,Adiponitrile,ADN; Hexanedinitrile,111-69-3,,,Nitrile,High_Voltage; High_Temperature,Medium,高电压二腈类参照溶剂

@@ -1,0 +1,9 @@
+﻿Priority_Group,Property_Name,Pilot_Total_Molecules,Before_Eligible_Molecules,Before_Coverage_Pct,After_Base_Eligible_Molecules,After_Base_Coverage_Pct,Coverage_Delta
+P0,Boiling_Point,9,9,100.0,9,100.0,0
+P0,Melting_Point,9,8,88.9,8,88.9,0
+P0,Vapor_Pressure,9,8,88.9,8,88.9,0
+P0,Flash_Point,9,9,100.0,8,88.9,-1
+P1,Decomposition_Temperature,9,1,11.1,0,0.0,-1
+P1,Heat_Of_Combustion,9,3,33.3,3,33.3,0
+P1,Dielectric_Constant,9,5,55.6,5,55.6,0
+P1,Viscosity,9,6,66.7,6,66.7,0

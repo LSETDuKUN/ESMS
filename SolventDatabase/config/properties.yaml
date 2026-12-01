@@ -1,0 +1,229 @@
+# 阶段 3.1：统一物性与电化学性质字典配置表 (Standard Property Dictionary)
+# 核心设计原则：
+# 1. 所有进入 properties.csv 的 Property_Name 必须在本字典中注册，杜绝同一性质出现多种拼写别名。
+# 2. 明确约束每项性质允许的测量对象 (allowed_measurement_objects)，防止将“含盐电解液配方性能”错误归因于“纯溶剂单分子”。
+# 3. 定义数据库标准单位 (standard_unit) 与推荐填写的结构化测量条件字段 (recommended_conditions)，但不强制无关性质填满所有列。
+
+version: "3.2.2"
+
+property_name_aliases:
+  Heat_of_Combustion: "Heat_Of_Combustion"
+
+valid_record_verification_statuses:
+  Verified_Primary: "已直接核对原始实验测定文献全文与实验条件"
+  Verified_DB_Record: "已核对权威数据库专论、NIST评估表或权威综述原文记录（尚未逐一核阅最底层一手论文全文）"
+  Verified: "向后兼容别名（迁移时默认映射为 Verified_DB_Record）"
+  Pending_Verification: "待核验（二级转引未核对或热力学/跨库校验存疑，不进入正式筛选）"
+  Test_Sample_Only: "前期用于验证数据库结构与单位换算的测试示例数据，不进入正式筛选"
+  Mock_Excluded: "模拟或演示数据，严禁进入任何正式分析与筛选"
+
+valid_provenance_tiers:
+  Primary_Literature: "直接来源于一手实验测定论文"
+  Primary_Cited_In_DB: "权威数据库条目中明确列出原始测定作者与年份"
+  Evaluated_DB_Average: "权威数据库(如NIST TRC)对多篇独立原始文献的统计评估值"
+  Review_Compilation: "权威同行评审综述论文汇总转引"
+  Handbook_Via_DB: "数据库转引自经典工具书手册(如CRC Handbook)"
+  Secondary_DB_Record: "权威安全/毒理/化学品数据库专论汇编(如HSDB、ILO-ICSC)"
+  Vendor_Catalog: "底层来源于化学试剂商产品目录(如Aldrich Catalog)"
+  Unverified_Secondary: "未经核实的二级转引来源"
+  Mock_Or_Test: "程序测试样本或模拟演示来源"
+
+valid_quality_flags:
+  Clean: "常规记录，无已知方法冲突或特殊限制"
+  Elevated_Temperature_Measurement: "高于室温常规区间的实测数据，需按目标温度窗口动态判断可比性"
+  Reduced_Pressure_Measurement: "减压条件下测得的数据，不参与常压性质直接比较"
+  Unspecified_Cup_Method: "闪点未标明开杯(Open_Cup)或闭杯(Closed_Cup)方法"
+  Qualitative_Interval_Onset: "定性热分解温度区间描述，不作为标准DSC/TGA起始分解温度"
+  Extrapolated_Value: "外推估算数值，排除出纯实验通道，仅在允许预测数据时独立展示"
+  Data_Conflict_Unresolved: "同一分子不同文献记录间存在显著数值冲突，原因待查原始文献"
+  Method_Inversion_Conflict: "跨库开闭杯闪点出现反常倒挂科学冲突警告，暂不参与严格排序"
+  Thermodynamic_Consistency_Warning: "与独立热力学数据交叉核算存在偏差警告"
+
+valid_measurement_objects:
+  Pure_Molecule: "单一纯物质（纯溶剂单分子本身，不含锂盐或共溶剂）"
+  Mixture: "不含锂盐的多溶剂物理混合物"
+  Electrolyte_Formulation: "完整电解液配方（含特定锂盐、浓度、单溶剂或混合溶剂及添加剂）"
+  Electrode_Interface: "特定电极/电解液界面体系（如 Pt、Al、Li 负极或正极表面反应测试）"
+
+valid_uncertainty_types:
+  - "SD"                     # 标准差 (Standard Deviation)
+  - "SE"                     # 标准误 (Standard Error)
+  - "CI95"                   # 95% 置信区间半宽
+  - "Range"                  # 文献报道半极差或上下限范围 (±)
+  - "Instrument_Resolution"  # 仪器标称精度/分辨率
+
+properties:
+  # ==================== 1. 挥发与相变性质 ====================
+  Boiling_Point:
+    label_zh: "沸点"
+    category: "Volatility_Phase"
+    standard_unit: "C"
+    allowed_units: ["C", "K", "F"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Pressure_kPa", "Test_Method"]
+
+  Melting_Point:
+    label_zh: "熔点 / 凝固点"
+    category: "Volatility_Phase"
+    standard_unit: "C"
+    allowed_units: ["C", "K", "F"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Pressure_kPa", "Test_Method"]
+
+  Vapor_Pressure:
+    label_zh: "饱和蒸气压"
+    category: "Volatility_Phase"
+    standard_unit: "kPa"
+    allowed_units: ["kPa", "Pa", "hPa", "mbar", "mmHg", "Torr", "bar", "atm", "psi"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  # ==================== 2. 热稳定性与阻燃相关性质 ====================
+  Flash_Point:
+    label_zh: "闪点"
+    category: "Thermal_Safety"
+    standard_unit: "C"
+    allowed_units: ["C", "K", "F"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method", "Test_Standard", "Pressure_kPa"]
+
+  Decomposition_Temperature:
+    label_zh: "热分解起始温度"
+    category: "Thermal_Safety"
+    standard_unit: "C"
+    allowed_units: ["C", "K", "F"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation", "Electrode_Interface"]
+    recommended_conditions: ["Test_Method"]
+
+  Heat_of_Decomposition:
+    label_zh: "热分解焓 / 放热量"
+    category: "Thermal_Safety"
+    standard_unit: "J/g"
+    allowed_units: ["J/g", "kJ/mol"]
+    allowed_measurement_objects: ["Pure_Molecule", "Electrolyte_Formulation", "Electrode_Interface"]
+    recommended_conditions: ["Test_Method", "Temperature_C"]
+
+  Heat_Of_Combustion:
+    label_zh: "标准燃烧热 / 燃烧焓幅值"
+    category: "Thermal_Safety"
+    standard_unit: "kJ/mol"
+    allowed_units: ["kJ/mol", "kcal/mol", "MJ/kg", "kJ/g"]
+    sign_convention: "Standard_Value 统一存为燃烧放热量绝对值 (>0, kJ/mol)，Raw_Value 原样保留文献负号(ΔcH°)或正号"
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  Self_Extinguishing_Time:
+    label_zh: "自熄时间 (SET)"
+    category: "Thermal_Safety"
+    standard_unit: "s/g"
+    allowed_units: ["s/g", "s"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method", "Salt_Type", "Salt_Concentration"]
+
+  # ==================== 3. 极性、配位与溶剂化性质 ====================
+  Dielectric_Constant:
+    label_zh: "相对介电常数"
+    category: "Polarity_Solvation"
+    standard_unit: "dimensionless"
+    allowed_units: ["dimensionless", ""]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  Dipole_Moment:
+    label_zh: "分子偶极矩"
+    category: "Polarity_Solvation"
+    standard_unit: "Debye"
+    allowed_units: ["Debye", "D"]
+    allowed_measurement_objects: ["Pure_Molecule"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  Donor_Number:
+    label_zh: "给体数 (Gutmann DN)"
+    category: "Polarity_Solvation"
+    standard_unit: "kcal/mol"
+    allowed_units: ["kcal/mol", "kJ/mol"]
+    allowed_measurement_objects: ["Pure_Molecule"]
+    recommended_conditions: ["Test_Method", "Temperature_C"]
+
+  Li_Binding_Energy:
+    label_zh: "Li+ 结合能 / 配位相互作用能"
+    category: "Polarity_Solvation"
+    standard_unit: "eV"
+    allowed_units: ["eV", "kcal/mol", "kJ/mol"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method"]
+
+  Solvation_Free_Energy:
+    label_zh: "溶剂化自由能"
+    category: "Polarity_Solvation"
+    standard_unit: "kcal/mol"
+    allowed_units: ["kcal/mol", "kJ/mol", "eV"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  # ==================== 4. 流动与离子传输性质 ====================
+  Viscosity:
+    label_zh: "动力黏度"
+    category: "Transport"
+    standard_unit: "mPa*s"
+    allowed_units: ["mPa*s", "mPas", "cP", "Pa*s", "Pas", "P"]
+    allowed_measurement_objects: ["Pure_Molecule", "Mixture", "Electrolyte_Formulation"]
+    recommended_conditions: ["Temperature_C", "Test_Method"]
+
+  Ionic_Conductivity:
+    label_zh: "离子电导率"
+    category: "Transport"
+    standard_unit: "mS/cm"
+    allowed_units: ["mS/cm", "S/cm", "S/m"]
+    # 关键约束：纯有机分子不含自由载流子，离子电导率严禁归因于 Pure_Molecule！
+    allowed_measurement_objects: ["Electrolyte_Formulation", "Mixture"]
+    recommended_conditions: ["Temperature_C", "Salt_Type", "Salt_Concentration", "Test_Method"]
+
+  # ==================== 5. 电化学稳定性与前线电子结构 ====================
+  Oxidation_Stability:
+    label_zh: "电化学氧化稳定性电位"
+    category: "Electrochemical_Electronic"
+    standard_unit: "V"
+    allowed_units: ["V"]
+    allowed_measurement_objects: ["Electrolyte_Formulation", "Electrode_Interface", "Pure_Molecule"]
+    recommended_conditions: ["Electrode", "Reference_Electrode", "Scan_Rate_mV_s", "Salt_Type", "Salt_Concentration", "Temperature_C", "Test_Method"]
+
+  Reduction_Stability:
+    label_zh: "电化学还原稳定性电位"
+    category: "Electrochemical_Electronic"
+    standard_unit: "V"
+    allowed_units: ["V"]
+    allowed_measurement_objects: ["Electrolyte_Formulation", "Electrode_Interface", "Pure_Molecule"]
+    recommended_conditions: ["Electrode", "Reference_Electrode", "Scan_Rate_mV_s", "Salt_Type", "Salt_Concentration", "Temperature_C", "Test_Method"]
+
+  HOMO:
+    label_zh: "最高占据分子轨道能级"
+    category: "Electrochemical_Electronic"
+    standard_unit: "eV"
+    allowed_units: ["eV", "Hartree"]
+    allowed_measurement_objects: ["Pure_Molecule", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method"]
+
+  LUMO:
+    label_zh: "最低未占分子轨道能级"
+    category: "Electrochemical_Electronic"
+    standard_unit: "eV"
+    allowed_units: ["eV", "Hartree"]
+    allowed_measurement_objects: ["Pure_Molecule", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method"]
+
+  Ionization_Potential:
+    label_zh: "电离能 (IP)"
+    category: "Electrochemical_Electronic"
+    standard_unit: "eV"
+    allowed_units: ["eV", "kcal/mol", "kJ/mol"]
+    allowed_measurement_objects: ["Pure_Molecule", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method"]
+
+  Electron_Affinity:
+    label_zh: "电子亲和能 (EA)"
+    category: "Electrochemical_Electronic"
+    standard_unit: "eV"
+    allowed_units: ["eV", "kcal/mol", "kJ/mol"]
+    allowed_measurement_objects: ["Pure_Molecule", "Electrolyte_Formulation"]
+    recommended_conditions: ["Test_Method"]

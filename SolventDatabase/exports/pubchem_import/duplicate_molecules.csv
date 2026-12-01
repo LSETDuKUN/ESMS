@@ -1,0 +1,2 @@
+﻿Candidate_ID,Input_Name,PubChem_CID,InChIKey,Duplicate_Type,Target_Molecule_ID,Existing_Primary_Name,Updated_Aliases
+CAND_006,"1,2-Dimethoxyethane",8071,XTHFKEDIFFGKHM-UHFFFAOYSA-N,Exact_InChIKey_Merged,MOL_0004,"1,2-Dimethoxyethane",DME; Monoglyme; Glyme; Ethylene glycol dimethyl ether; Dimethyl Cellosolve

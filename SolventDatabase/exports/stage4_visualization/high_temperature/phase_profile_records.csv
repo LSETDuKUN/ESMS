@@ -1,0 +1,5 @@
+﻿Property_Name,Entity_ID,Status,Code,Numeric_Value,Property_ID,Source_ID,Evidence_Grade,Cohort,Temperature_C,Pressure_kPa,Standard_Unit
+Melting_Point,MOL_0013,ADMITTED,ADMITTED_OK,-46.0,PROP_049,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""[\""Pure_Molecule\"", \""\"", \""\""]"", """", ""101.325""]",,101.325,C
+Boiling_Point,MOL_0013,ADMITTED,ADMITTED_OK,197.2,PROP_048,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""[\""Pure_Molecule\"", \""\"", \""\""]"", """", ""101.325""]",,101.325,C
+Melting_Point,MOL_0017,ADMITTED,ADMITTED_OK,1.85,PROP_081,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""[\""Pure_Molecule\"", \""\"", \""\""]"", """", """"]",,,C
+Boiling_Point,MOL_0017,ADMITTED,ADMITTED_OK,295.05,PROP_080,SRC_NIST_SRD69,Grade_C_Verified_Secondary_DB,"[""[\""Pure_Molecule\"", \""\"", \""\""]"", """", ""101.325""]",,101.325,C

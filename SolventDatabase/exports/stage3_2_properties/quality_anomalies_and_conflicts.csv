@@ -1,0 +1,82 @@
+﻿Check_Type,Molecule_ID,Molecule_Name,Property_Name,Property_IDs,Detail
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Boiling_Point,PROP_013,"未填写推荐结构化条件列 ['Test_Method']（原文本条件: Normal boiling point, NIST evaluated average of 9 values）"
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Boiling_Point,PROP_014,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Melting_Point,PROP_015,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: Biltz, Fischer, et al., 1930 (TRC uncertainty 0.5 K)）"
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Melting_Point,PROP_016,"未填写推荐结构化条件列 ['Test_Method']（原文本条件: Battery-grade anhydrous DMC, 1 atm）"
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Vapor_Pressure,PROP_017,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Vapor_Pressure,PROP_018,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Flash_Point,PROP_019,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: Closed cup）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Flash_Point,PROP_020,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: Open cup）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Viscosity,PROP_022,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0003,Dimethyl carbonate,Viscosity,PROP_023,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C (Table 1)）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Boiling_Point,PROP_024,未填写推荐结构化条件列 ['Test_Method']（原文本条件: NIST evaluated average of 11 values）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Boiling_Point,PROP_025,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Melting_Point,PROP_026,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: Guanquan, Ott, et al., 1986 (TRC)）"
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Melting_Point,PROP_027,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: 1 atm (HSDB notes -71 C also reported)）"
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Vapor_Pressure,PROP_028,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Flash_Point,PROP_029,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 29 F (-2 C) Closed Cup）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Dielectric_Constant,PROP_031,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0004,"1,2-Dimethoxyethane",Viscosity,PROP_032,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0006,Diethyl ethylphosphonate,Boiling_Point,PROP_033,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 760 mmHg）
+Recommended_Condition_Incomplete,MOL_0006,Diethyl ethylphosphonate,Boiling_Point,PROP_034,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 180-181 F at 11 mmHg reduced pressure）
+Recommended_Condition_Incomplete,MOL_0006,Diethyl ethylphosphonate,Flash_Point,PROP_035,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 221 F Open Cup）
+Recommended_Condition_Incomplete,MOL_0006,Diethyl ethylphosphonate,Vapor_Pressure,PROP_036,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C (Haz-Map secondary entry)）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Boiling_Point,PROP_037,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 0.987 bar (Aldrich 1990)）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Boiling_Point,PROP_038,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 760 mmHg）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Melting_Point,PROP_039,"未填写推荐结构化条件列 ['Pressure_kPa']（原文本条件: Marsh, 1987 (TRC calibration standard)）"
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Melting_Point,PROP_040,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Vapor_Pressure,PROP_041,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Flash_Point,PROP_042,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 290 F (143 C) Open Cup）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Flash_Point,PROP_043,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: Table 1 flash point）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Dielectric_Constant,PROP_046,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 40 C (above melting point)）
+Recommended_Condition_Incomplete,MOL_0011,Ethylene carbonate,Viscosity,PROP_047,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 40 C liquid）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Boiling_Point,PROP_048,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 760 mmHg）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Melting_Point,PROP_049,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Vapor_Pressure,PROP_050,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Vapor_Pressure,PROP_051,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Flash_Point,PROP_052,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 150 C (302 F) Closed cup）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Flash_Point,PROP_053,"未填写推荐结构化条件列 ['Test_Method', 'Test_Standard']（原文本条件: ICSC card value (cup method not specified)）"
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Dielectric_Constant,PROP_054,未填写推荐结构化条件列 ['Test_Method']（原文本条件: Secondary citation (~20-25 C)）
+Recommended_Condition_Incomplete,MOL_0013,Trimethyl phosphate,Viscosity,PROP_055,未填写推荐结构化条件列 ['Test_Method']（原文本条件: Secondary citation (~20-25 C)）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Boiling_Point,PROP_056,"未填写推荐结构化条件列 ['Test_Method']（原文本条件: Haertel, 1985 (TRC)）"
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Boiling_Point,PROP_057,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 760 mmHg）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Melting_Point,PROP_058,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Vapor_Pressure,PROP_059,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 25 C）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Vapor_Pressure,PROP_060,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Flash_Point,PROP_061,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 240 F (115 C) Open cup）
+Recommended_Condition_Incomplete,MOL_0014,Triethyl phosphate,Dielectric_Constant,PROP_062,未填写推荐结构化条件列 ['Test_Method']（原文本条件: Liquid pure TEP (HSDB monograph 2561)）
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Boiling_Point,PROP_063,"未填写推荐结构化条件列 ['Test_Method']（原文本条件: Tripathi, RajaRam, et al., 1975 (TRC)）"
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Boiling_Point,PROP_064,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 760 mmHg (slight decomp near bp noted in literature)）
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Melting_Point,PROP_065,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: Jannelli and Pansini, 1985 (TRC)）"
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Vapor_Pressure,PROP_066,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 118 C）
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Flash_Point,PROP_068,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 177 C (350 F) Open Cup）
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Dielectric_Constant,PROP_069,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 30 C liquid phase (above Tfus 28.5 C)）
+Recommended_Condition_Incomplete,MOL_0015,Sulfolane,Viscosity,PROP_070,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 30 C liquid phase）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Boiling_Point,PROP_071,未填写推荐结构化条件列 ['Test_Method']（原文本条件: TRC 1982 / Weast & Grasselli 1989 (435.2 K)）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Melting_Point,PROP_072,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: Beaumont, Clegg, et al., 1966 (TRC)）"
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Melting_Point,PROP_073,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 1 atm）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Vapor_Pressure,PROP_074,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Flash_Point,PROP_075,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 153 F (67 C) Closed Cup）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Flash_Point,PROP_076,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 51 C c.c.）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Viscosity,PROP_078,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0016,Diglyme,Dielectric_Constant,PROP_079,未填写推荐结构化条件列 ['Test_Method']（原文本条件: Secondary citation (20 C)）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Boiling_Point,PROP_080,"未填写推荐结构化条件列 ['Test_Method']（原文本条件: Weast and Grasselli, 1989 (CRC / NIST)）"
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Melting_Point,PROP_081,"未填写推荐结构化条件列 ['Pressure_kPa', 'Test_Method']（原文本条件: NIST evaluated average of 8 values）"
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Vapor_Pressure,PROP_082,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 6.8e-4 mmHg at 25 C）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Vapor_Pressure,PROP_083,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 0.3 Pa at 20 C）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Flash_Point,PROP_084,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 200 F (93 C) Open Cup）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Flash_Point,PROP_085,未填写推荐结构化条件列 ['Test_Standard']（原文本条件: 159 C c.c.）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Viscosity,PROP_086,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 20 C）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Viscosity,PROP_087,未填写推荐结构化条件列 ['Test_Method']（原文本条件: 70 C）
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Heat_Of_Combustion,PROP_088,"未填写推荐结构化条件列 ['Temperature_C', 'Test_Method']（原文本条件: -40.4e6 J/kg (HSDB 627)）"
+Recommended_Condition_Incomplete,MOL_0017,Adiponitrile,Dielectric_Constant,PROP_089,未填写推荐结构化条件列 ['Test_Method']（原文本条件: Secondary citation (25 C)）
+Multi_Source_Spread_Preserved,MOL_0003,Dimethyl carbonate,Melting_Point,PROP_015; PROP_016,"极差=10.2（独立保留未合并求均值）：PROP_015=-5.6 C [方法:未注明, T:-C, P:-kPa, 来源:SRC_NIST_SRD69, 状态:Verified_DB_Record] vs PROP_016=4.6 C [方法:未注明, T:-C, P:101.325kPa, 来源:SRC_XU_2004, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0004,"1,2-Dimethoxyethane",Melting_Point,PROP_026; PROP_027,"极差=11.21（独立保留未合并求均值）：PROP_026=-69.21 C [方法:未注明, T:-C, P:-kPa, 来源:SRC_NIST_SRD69, 状态:Verified_DB_Record] vs PROP_027=-58.0 C [方法:未注明, T:-C, P:-kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0006,Diethyl ethylphosphonate,Boiling_Point,PROP_033; PROP_034,"极差=115.5（独立保留未合并求均值）：PROP_033=198.0 C [方法:未注明, T:-C, P:101.325kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_034=82.5 C [方法:未注明, T:-C, P:1.4665kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0011,Ethylene carbonate,Flash_Point,PROP_042; PROP_043,"极差=17（独立保留未合并求均值）：PROP_042=143.0 C [方法:Open_Cup, T:-C, P:101.325kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_043=160.0 C [方法:Closed_Cup, T:-C, P:101.325kPa, 来源:SRC_XU_2004, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0013,Trimethyl phosphate,Flash_Point,PROP_052; PROP_053,"极差=43（独立保留未合并求均值）：PROP_052=150.0 C [方法:Closed_Cup, T:-C, P:101.325kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_053=107.0 C [方法:未注明, T:-C, P:101.325kPa, 来源:SRC_ILO_ICSC, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0014,Triethyl phosphate,Vapor_Pressure,PROP_059; PROP_060,"极差=0.032（独立保留未合并求均值）：PROP_059=0.051996 kPa [方法:未注明, T:25.0C, P:-kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_060=0.02 kPa [方法:未注明, T:20.0C, P:-kPa, 来源:SRC_ILO_ICSC, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0016,Diglyme,Flash_Point,PROP_075; PROP_076,"极差=16.22（独立保留未合并求均值）：PROP_075=67.2222 C [方法:Closed_Cup, T:-C, P:101.325kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_076=51.0 C [方法:Closed_Cup, T:-C, P:101.325kPa, 来源:SRC_ILO_ICSC, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0017,Adiponitrile,Flash_Point,PROP_084; PROP_085,"极差=65.67（独立保留未合并求均值）：PROP_084=93.3333 C [方法:Open_Cup, T:-C, P:101.325kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_085=159.0 C [方法:Closed_Cup, T:-C, P:101.325kPa, 来源:SRC_ILO_ICSC, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0017,Adiponitrile,Vapor_Pressure,PROP_082; PROP_083,"极差=0.000209（独立保留未合并求均值）：PROP_082=9.1e-05 kPa [方法:未注明, T:25.0C, P:-kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_083=0.0003 kPa [方法:未注明, T:20.0C, P:-kPa, 来源:SRC_ILO_ICSC, 状态:Verified_DB_Record]"
+Multi_Source_Spread_Preserved,MOL_0017,Adiponitrile,Viscosity,PROP_086; PROP_087,"极差=6.5（独立保留未合并求均值）：PROP_086=9.1 mPa*s [方法:未注明, T:20.0C, P:-kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record] vs PROP_087=2.6 mPa*s [方法:未注明, T:70.0C, P:-kPa, 来源:SRC_NLM_HSDB, 状态:Verified_DB_Record]"

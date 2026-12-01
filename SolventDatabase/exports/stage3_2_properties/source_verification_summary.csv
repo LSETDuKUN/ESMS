@@ -1,0 +1,13 @@
+﻿Source_ID,Source_Name,Source_Type,Source_Reliability,Source_Verification_Status,Total_Linked_Properties,Verified_Records,Pending_Verification_Records,Test_Or_Mock_Records,Screening_Eligible_Records
+SRC_LOCAL,Local Curated Input,Manual_Entry,Curated_Input,Verified_Structure_Only,0,0,0,0,0
+SRC_001,NIST Chemistry WebBook,Database,High_Authoritative_DB,Pending_Original_Record_Check,6,0,0,6,0
+SRC_002,PubChem Compound Database,Database,Aggregated_Public_DB,Pending_Original_Record_Check,2,0,0,2,0
+SRC_003,[MOCK] Test Literature Record,Literature,Mock_Test_Only,Mock_Demo_Exclude_From_Screening,2,0,0,2,0
+SRC_004,[DEMO] Internal QSPR Demo Model v0.1,Prediction_Model,Mock_Test_Only,Mock_Demo_Exclude_From_Screening,1,0,0,1,0
+SRC_005,[DEMO] DFT Calculation Demo (B3LYP/6-311++G**),Quantum_Calculation,Mock_Test_Only,Mock_Demo_Exclude_From_Screening,1,0,0,1,0
+SRC_007,PubChem Compound Database (PUG REST API),Database_API,High_Authoritative_DB,Verified_Molecular_Identity,0,0,0,0,0
+SRC_NIST_SRD69,NIST Chemistry WebBook (SRD 69),Database,High_Authoritative_DB,Verified,16,16,0,0,15
+SRC_NLM_HSDB,"Hazardous Substances Data Bank (HSDB, NLM/NIH)",Database,High_Authoritative_DB,Verified,38,37,1,0,33
+SRC_ILO_ICSC,ILO-WHO International Chemical Safety Cards (ICSCs),Database,High_Authoritative_DB,Verified,9,9,0,0,8
+SRC_XU_2004,"K. Xu, Chem. Rev. 2004, 104(10), 4303-4418",Literature,Peer_Reviewed_Literature,Verified,9,9,0,0,9
+SRC_SEC_UNCHECKED,Secondary Electrolyte Compilation (Pending Original PDF Verification),Literature_Secondary,Secondary_Citation,Pending_Original_Record_Check,5,0,5,0,0

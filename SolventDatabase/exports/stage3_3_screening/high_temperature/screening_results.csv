@@ -1,0 +1,95 @@
+﻿Entity_ID,Property_Name,Status,Code,Numeric_Value,Property_ID,Source_ID,Evidence_Grade,Cohort,Temperature_C,Pressure_kPa,Standard_Unit
+MOL_0017,Boiling_Point,ADMITTED,ADMITTED_OK,295.05,PROP_080,SRC_NIST_SRD69,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0015,Boiling_Point,ADMITTED,ADMITTED_OK,288.05,PROP_063,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0015,Boiling_Point,ADMITTED,ADMITTED_OK,285.0,PROP_064,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0011,Boiling_Point,ADMITTED,ADMITTED_OK,248.0,PROP_038,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0014,Boiling_Point,ADMITTED,ADMITTED_OK,215.85,PROP_056,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0014,Boiling_Point,ADMITTED,ADMITTED_OK,215.5,PROP_057,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0006,Boiling_Point,ADMITTED,ADMITTED_OK,198.0,PROP_033,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0013,Boiling_Point,ADMITTED,ADMITTED_OK,197.2,PROP_048,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0016,Boiling_Point,ADMITTED,ADMITTED_OK,162.0,PROP_071,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0003,Boiling_Point,ADMITTED,ADMITTED_OK,90.5,PROP_014,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0003,Boiling_Point,ADMITTED,ADMITTED_OK,90.35,PROP_013,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0004,Boiling_Point,ADMITTED,ADMITTED_OK,84.85,PROP_024,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0004,Boiling_Point,ADMITTED,ADMITTED_OK,84.0,PROP_025,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0005,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0007,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0012,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0002,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_002,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0008,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_004,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0009,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_006,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0006,Boiling_Point,REJECTED,L3_PRESSURE_MISMATCH,,PROP_034,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,1.4665,C
+MOL_0011,Boiling_Point,REJECTED,L2_VENDOR_CATALOG_INSUFFICIENT,,PROP_037,SRC_NIST_SRD69,Grade_D_Catalog_Or_Qualitative,"[""Pure_Molecule"", """", """"]",,98.7,C
+MOL_0009,Boiling_Point,REJECTED,L1_MOCK_EXCLUDED,,PROP_007,SRC_003,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Distillation"", """"]",,101.325,C
+MOL_0009,Boiling_Point,REJECTED,L1_MOCK_EXCLUDED,,PROP_008,SRC_004,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Group_Contribution_QSPR"", """"]",,,C
+MOL_0002,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0003,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0004,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0005,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0006,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0007,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0008,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0009,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0012,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0013,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0014,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0015,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0016,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0017,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0011,Decomposition_Temperature,REJECTED,L2_QUALITATIVE_THERMAL_INTERVAL,,PROP_044,SRC_NLM_HSDB,Grade_D_Catalog_Or_Qualitative,"[""Pure_Molecule"", ""Thermal_Decomposition_Onset"", """"]",,,C
+MOL_0004,Melting_Point,ADMITTED,ADMITTED_OK,-69.21,PROP_026,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0016,Melting_Point,ADMITTED,ADMITTED_OK,-68.0,PROP_073,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0016,Melting_Point,ADMITTED,ADMITTED_OK,-64.05,PROP_072,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0004,Melting_Point,ADMITTED,ADMITTED_OK,-58.0,PROP_027,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0014,Melting_Point,ADMITTED,ADMITTED_OK,-56.4,PROP_058,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0013,Melting_Point,ADMITTED,ADMITTED_OK,-46.0,PROP_049,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0017,Melting_Point,ADMITTED,ADMITTED_OK,1.85,PROP_081,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0015,Melting_Point,ADMITTED,ADMITTED_OK,28.46,PROP_065,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0011,Melting_Point,ADMITTED,ADMITTED_OK,36.4,PROP_040,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0011,Melting_Point,ADMITTED,ADMITTED_OK,36.32,PROP_039,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", ""Triple_Point_Cell"", """"]",,,C
+MOL_0002,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0005,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0006,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0007,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0008,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0009,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0012,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0003,Melting_Point,REJECTED,L2_UNRESOLVED_DATA_CONFLICT,,PROP_015,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """"]",,,C
+MOL_0003,Melting_Point,REJECTED,L2_UNRESOLVED_DATA_CONFLICT,,PROP_016,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",,101.325,C
+MOL_0002,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0005,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0007,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0008,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0009,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0012,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0003,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_017,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0003,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_018,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0004,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_028,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,kPa
+MOL_0006,Vapor_Pressure,REJECTED,L2_PENDING_VERIFICATION,,PROP_036,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0011,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_041,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0013,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_050,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0013,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_051,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,kPa
+MOL_0014,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_059,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0014,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_060,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,kPa
+MOL_0015,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_066,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",118.0,,kPa
+MOL_0016,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_074,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,kPa
+MOL_0017,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_082,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,kPa
+MOL_0017,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_083,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,kPa
+MOL_0015,Vapor_Pressure,REJECTED,L1_DATA_TYPE_NOT_ALLOWED,,PROP_067,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Extrapolated_Vapor_Pressure"", """"]",27.6,,kPa
+MOL_0017,Viscosity,ADMITTED,ADMITTED_OK,2.6,PROP_087,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 70.0]",70.0,,mPa*s
+MOL_0002,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0005,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0006,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0007,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0008,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0009,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0012,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0014,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,
+MOL_0003,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_022,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,mPa*s
+MOL_0003,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_023,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,mPa*s
+MOL_0004,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_032,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",25.0,,mPa*s
+MOL_0011,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_047,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",40.0,,mPa*s
+MOL_0013,Viscosity,REJECTED,L2_PENDING_VERIFICATION,,PROP_055,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """"]",25.0,,mPa*s
+MOL_0015,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_070,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",30.0,,mPa*s
+MOL_0016,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_078,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,mPa*s
+MOL_0017,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_086,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """"]",20.0,,mPa*s

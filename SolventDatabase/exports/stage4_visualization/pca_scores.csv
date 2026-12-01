@@ -1,0 +1,16 @@
+﻿Molecule_ID,Name,Functional_Groups,Target_Tags,Molecule_Status,PC1,PC2
+MOL_0002,Propylene carbonate,Carbonate_Ester,Baseline_Reference; High_Temperature,Reference,-0.7758041225784303,-0.9372046365194224
+MOL_0003,Dimethyl carbonate,Carbonate_Ester,Baseline_Reference; High_Voltage,Reference,-1.2293587517974924,-0.7136448142128097
+MOL_0004,"1,2-Dimethoxyethane",Ether,Baseline_Reference; Li_Metal_Reference,Reference,-1.660151126396105,2.294787493862635
+MOL_0005,Ethyl acetate,Carboxylic_Ester,Low_Temp_Reference,Reference,-1.609137780310209,0.17502723271230847
+MOL_0006,Diethyl ethylphosphonate,Phosphonate_Ester,Flame_Retardant; High_Temperature,Candidate,3.5891893785232156,0.5414115928955108
+MOL_0007,"1,3-Dioxolane",Ether,Baseline_Reference; Li_Metal_Reference,Reference,-3.311087963845843,1.7415593119631232
+MOL_0008,Succinonitrile,Nitrile,High_Voltage; High_Temperature,Candidate,-0.9479071918966918,-2.5598206226526927
+MOL_0009,Dimethyl sulfone,Sulfone,High_Voltage; High_Temperature,Candidate,-1.6988846412307324,0.12420977586771574
+MOL_0011,Ethylene carbonate,Carbonate_Ester,Baseline_Reference; High_Voltage,Reference,-1.7308131033148197,-0.9520279095955307
+MOL_0012,Diethyl carbonate,Carbonate_Ester,Baseline_Reference,Reference,0.7058300585818204,-0.10099487110238431
+MOL_0013,Trimethyl phosphate,Phosphate_Ester,Flame_Retardant; High_Temperature,Candidate,2.1632600288338413,0.10571838060187184
+MOL_0014,Triethyl phosphate,Phosphate_Ester,Flame_Retardant; High_Temperature,Candidate,4.934248541421235,0.26728820046964546
+MOL_0015,Sulfolane,Sulfone,High_Voltage; High_Temperature,Candidate,-0.6630023565244854,-0.3420998609364735
+MOL_0016,Diglyme,Ether,Baseline_Reference; High_Temperature,Reference,1.2021521942380882,2.2077934908299914
+MOL_0017,Adiponitrile,Nitrile,High_Voltage; High_Temperature,Candidate,1.031466836296606,-1.852002764183491

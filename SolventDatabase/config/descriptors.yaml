@@ -1,0 +1,130 @@
+# 阶段二：分子结构描述符规范与物理定义配置表 (Descriptor Specification)
+# 原则：
+# 1. 核心二维描述符 (core_2d_descriptors) 由规范化分子拓扑结构唯一确定，作为数据库主表字段及默认统计分析特征。
+# 2. 扩展三维描述符 (extended_3d_descriptors) 必须具备明确物理定义与可复现构象生成协议，不混入主表必填项，按需开启。
+# 3. 分子指纹 (Morgan Fingerprint) 属于高维离散比特向量，独立存储，严禁与连续型描述符直接拼接做 PCA。
+
+version: "2.1"
+
+calculation_metadata:
+  config_version: "2.1"
+  engine: "RDKit"
+  conformer_3d_protocol:
+    embedding: "ETKDGv3"
+    random_seed: 42
+    force_field_primary: "MMFF94s"
+    force_field_fallback: "UFF"
+    max_iters: 200
+    vdw_grid_spacing_A: 0.2
+    vdw_box_margin_A: 2.0
+  pca_selection_policy: "严格由本文件 core_2d_descriptors 中 pca_include=true 唯一驱动，下游统计代码禁止硬编码第二份名单"
+
+core_2d_descriptors:
+  - name: "Molecular_Weight"
+    label_zh: "相对分子质量"
+    unit: "g/mol"
+    dtype: "float"
+    method: "RDKit Descriptors.MolWt (基于标准原子量加权平均)"
+    pca_include: true
+
+  - name: "Exact_Mass"
+    label_zh: "精确单同位素质量"
+    unit: "Da"
+    dtype: "float"
+    method: "RDKit Descriptors.ExactMolWt (基于最丰富天然同位素精确质量)"
+    pca_include: false  # 与 Molecular_Weight 高度共线 (r > 0.9999)，统计降维时默认仅保留 Molecular_Weight 避免冗余权重加倍
+
+  - name: "TPSA"
+    label_zh: "拓扑极性表面积"
+    unit: "Å²"
+    dtype: "float"
+    method: "RDKit Descriptors.TPSA (Ertl 极性片段贡献法，默认计入 N/O，P/S 遵循标准 Ertl 定义)"
+    pca_include: true
+
+  - name: "HBD"
+    label_zh: "氢键供体数量"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit Lipinski.NumHDonors (N-H 与 O-H 数目)"
+    pca_include: true
+
+  - name: "HBA"
+    label_zh: "氢键受体数量"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit Lipinski.NumHAcceptors (含孤对电子的 N/O 杂原子位点数)"
+    pca_include: true
+
+  - name: "RDKit_Crippen_LogP"
+    label_zh: "Crippen 计算脂水分配系数"
+    unit: "dimensionless"
+    dtype: "float"
+    method: "RDKit Crippen.MolLogP (Wildman-Crippen 原子贡献估算值，非实验测定 LogP)"
+    pca_include: true
+
+  - name: "Rotatable_Bonds"
+    label_zh: "可旋转单键数量"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit Lipinski.NumRotatableBonds (非环、非端基、非酰胺可旋转单键)"
+    pca_include: true
+
+  - name: "Heavy_Atom_Count"
+    label_zh: "重原子数量"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit Lipinski.HeavyAtomCount (非氢原子总数)"
+    pca_include: true
+
+  - name: "Ring_Count"
+    label_zh: "总环数"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit rdMolDescriptors.CalcNumRings (SSSR 最小环集合数量)"
+    pca_include: true
+
+  - name: "Aromatic_Ring_Count"
+    label_zh: "芳香环数量"
+    unit: "count"
+    dtype: "int"
+    method: "RDKit rdMolDescriptors.CalcNumAromaticRings"
+    pca_include: true
+
+  - name: "Fraction_Csp3"
+    label_zh: "饱和碳比例 (sp3 杂化碳占比)"
+    unit: "ratio [0,1]"
+    dtype: "float"
+    method: "RDKit rdMolDescriptors.CalcFractionCSP3 (无机/无碳分子记为 0.0)"
+    pca_include: true
+
+  - name: "Bertz_CT"
+    label_zh: "Bertz 拓扑复杂度指标"
+    unit: "dimensionless"
+    dtype: "float"
+    method: "RDKit GraphDescriptors.BertzCT (综合支化度与杂原子多样性的图论复杂度)"
+    pca_include: true
+
+extended_3d_descriptors:
+  - name: "RDKit_VdW_Volume_3D"
+    label_zh: "三维范德华分子体积"
+    unit: "Å³"
+    dtype: "float"
+    enabled_by_default: true
+    method: >
+      基于 RDKit ETKDGv3 (randomSeed=42) 生成初始三维构象，经 MMFF94s 力场（缺失参数时回退 UFF）能量最小化后，
+      使用 AllChem.ComputeMolVolume (gridSpacing=0.2 Å, Bondi 原子范德华半径) 数值积分计算单分子三维范德华体积。
+      注：多组分盐或构象嵌入失败分子返回空值，绝不用经验摩尔折射率或原子加和公式冒充。
+    pca_include: false
+
+fingerprint_spec:
+  type: "Morgan_Fingerprint (ECFP4-like)"
+  radius: 2
+  n_bits: 2048
+  include_chirality: true
+  storage_policy: "独立文件存储 (data/processed/morgan_fingerprints.csv)，严禁混入连续型描述符 PCA 矩阵"
+
+standardization_spec:
+  default_method: "StandardScaler"
+  supported_methods: ["StandardScaler", "RobustScaler"]
+  zero_variance_handling: "标准差为 0 的常数特征标准化值置为 0.0 并标记 Zero_Variance_Flag=True"
+  outlier_zscore_threshold: 3.0

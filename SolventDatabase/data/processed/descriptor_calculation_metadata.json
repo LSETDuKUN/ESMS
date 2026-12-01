@@ -1,0 +1,48 @@
+{
+  "rdkit_version": "2026.09.3",
+  "descriptors_config_version": "2.1",
+  "computed_at": "2026-12-01 10:34:35",
+  "molecule_count": 17,
+  "core_2d_descriptors": [
+    "Molecular_Weight",
+    "Exact_Mass",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RDKit_Crippen_LogP",
+    "Rotatable_Bonds",
+    "Heavy_Atom_Count",
+    "Ring_Count",
+    "Aromatic_Ring_Count",
+    "Fraction_Csp3",
+    "Bertz_CT"
+  ],
+  "pca_feature_columns_from_config": [
+    "Molecular_Weight",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RDKit_Crippen_LogP",
+    "Rotatable_Bonds",
+    "Heavy_Atom_Count",
+    "Ring_Count",
+    "Aromatic_Ring_Count",
+    "Fraction_Csp3",
+    "Bertz_CT"
+  ],
+  "compute_3d_volume_enabled": true,
+  "conformer_3d_protocol": {
+    "embedding": "ETKDGv3",
+    "random_seed": 42,
+    "force_field_primary": "MMFF94s",
+    "force_field_fallback": "UFF",
+    "max_iters": 200,
+    "vdw_grid_spacing_A": 0.2,
+    "vdw_box_margin_A": 2.0
+  },
+  "scaler_method": "StandardScaler",
+  "morgan_fingerprint": {
+    "radius": 2,
+    "n_bits": 2048
+  }
+}

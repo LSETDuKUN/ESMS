@@ -1,0 +1,212 @@
+﻿Entity_ID,Property_Name,Status,Code,Numeric_Value,Property_ID,Source_ID,Evidence_Grade,Cohort,Temperature_C,Pressure_kPa,Standard_Unit,Outcome,Unresolved_Conflict,Mode,State
+MOL_0002,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0003,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0004,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0005,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0006,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0007,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0008,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0009,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0012,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0013,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0014,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0015,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0016,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0017,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0011,Decomposition_Temperature,REJECTED,L2_QUALITATIVE_THERMAL_INTERVAL,,PROP_044,SRC_NLM_HSDB,Grade_D_Catalog_Or_Qualitative,"[""Pure_Molecule"", ""Thermal_Decomposition_Onset"", """", null, null]",,,C,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0011,Flash_Point,ADMITTED,ADMITTED_OK,160.0,PROP_043,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0013,Flash_Point,ADMITTED,ADMITTED_OK,150.0,PROP_052,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0016,Flash_Point,ADMITTED,ADMITTED_OK,67.2222,PROP_075,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0016,Flash_Point,ADMITTED,ADMITTED_OK,51.0,PROP_076,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0003,Flash_Point,ADMITTED,ADMITTED_OK,14.0,PROP_019,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0004,Flash_Point,ADMITTED,ADMITTED_OK,-2.0,PROP_029,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0005,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0007,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0009,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0012,Flash_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0013,Flash_Point,REJECTED,L3_METHOD_UNSPECIFIED,,PROP_053,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0002,Flash_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_003,SRC_002,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0017,Flash_Point,REJECTED,L2_METHOD_INVERSION_CONFLICT_HOLD,,PROP_085,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Closed_Cup"", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,True,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0008,Flash_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_005,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Closed_Cup"", """", null, null]",,,C,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0003,Flash_Point,REJECTED,L3_METHOD_MISMATCH,,PROP_020,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0006,Flash_Point,REJECTED,L3_METHOD_MISMATCH,,PROP_035,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0011,Flash_Point,REJECTED,L3_METHOD_MISMATCH,,PROP_042,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0014,Flash_Point,REJECTED,L3_METHOD_MISMATCH,,PROP_061,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0015,Flash_Point,REJECTED,L3_METHOD_MISMATCH,,PROP_068,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0017,Flash_Point,REJECTED,L2_METHOD_INVERSION_CONFLICT_HOLD,,PROP_084,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Open_Cup"", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,True,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0016,Heat_Of_Combustion,ADMITTED,ADMITTED_OK,3805.5,PROP_077,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", ""Bomb_Calorimetry_Ccb"", """", 25.0, null]",25.0,,kJ/mol,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0011,Heat_Of_Combustion,ADMITTED,ADMITTED_OK,1069.3,PROP_045,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", ""Bomb_Calorimetry_Ccb_Liquid"", """", 25.0, null]",25.0,,kJ/mol,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0004,Heat_Of_Combustion,ADMITTED,ADMITTED_OK,2623.6,PROP_030,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", ""Rotating_Bomb_Calorimetry_Ccr"", """", 25.0, null]",25.0,,kJ/mol,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0002,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0003,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0005,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0006,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0007,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0008,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0009,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0012,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0013,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0014,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0015,Heat_Of_Combustion,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0017,Heat_Of_Combustion,REJECTED,L2_PENDING_VERIFICATION,,PROP_088,SRC_NLM_HSDB,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", null, null]",,,kJ/mol,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0002,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0003,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0004,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0005,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0006,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0007,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0008,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0009,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0011,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0012,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0013,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0014,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0015,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0016,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0017,Self_Extinguishing_Time,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0017,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.0003,PROP_083,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0014,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.02,PROP_060,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0013,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.11,PROP_051,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0016,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.33,PROP_074,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0004,Vapor_Pressure,ADMITTED,ADMITTED_OK,6.399474,PROP_028,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0017,Vapor_Pressure,ADMITTED,ADMITTED_OK,9.1e-05,PROP_082,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0011,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.001307,PROP_041,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0014,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.051996,PROP_059,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0013,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.113324,PROP_050,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0003,Vapor_Pressure,ADMITTED,ADMITTED_OK,7.38126,PROP_017,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0003,Vapor_Pressure,ADMITTED,ADMITTED_OK,7.4,PROP_018,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,flame_retardant,ADMITTED
+MOL_0002,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0005,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0007,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0008,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0009,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0012,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,flame_retardant,MISSING_DATA
+MOL_0015,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_066,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 118.0, null]",118.0,,kPa,CONDITION_MISMATCH,False,flame_retardant,CONDITION_MISMATCH
+MOL_0006,Vapor_Pressure,REJECTED,L2_PENDING_VERIFICATION,,PROP_036,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0015,Vapor_Pressure,REJECTED,L1_DATA_TYPE_NOT_ALLOWED,,PROP_067,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Extrapolated_Vapor_Pressure"", """", 27.6, null]",27.6,,kPa,INSUFFICIENT_EVIDENCE,False,flame_retardant,INSUFFICIENT_EVIDENCE
+MOL_0017,Boiling_Point,ADMITTED,ADMITTED_OK,295.05,PROP_080,SRC_NIST_SRD69,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0015,Boiling_Point,ADMITTED,ADMITTED_OK,288.05,PROP_063,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0015,Boiling_Point,ADMITTED,ADMITTED_OK,285.0,PROP_064,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0011,Boiling_Point,ADMITTED,ADMITTED_OK,248.0,PROP_038,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0014,Boiling_Point,ADMITTED,ADMITTED_OK,215.85,PROP_056,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0014,Boiling_Point,ADMITTED,ADMITTED_OK,215.5,PROP_057,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0006,Boiling_Point,ADMITTED,ADMITTED_OK,198.0,PROP_033,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0013,Boiling_Point,ADMITTED,ADMITTED_OK,197.2,PROP_048,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0016,Boiling_Point,ADMITTED,ADMITTED_OK,162.0,PROP_071,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0003,Boiling_Point,ADMITTED,ADMITTED_OK,90.5,PROP_014,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0003,Boiling_Point,ADMITTED,ADMITTED_OK,90.35,PROP_013,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Boiling_Point,ADMITTED,ADMITTED_OK,84.85,PROP_024,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Boiling_Point,ADMITTED,ADMITTED_OK,84.0,PROP_025,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0005,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0007,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0012,Boiling_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0006,Boiling_Point,REJECTED,L3_PRESSURE_MISMATCH,,PROP_034,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 1.4665]",,1.4665,C,CONDITION_MISMATCH,False,high_temperature,CONDITION_MISMATCH
+MOL_0002,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_002,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0008,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_004,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0009,Boiling_Point,REJECTED,L1_TEST_SAMPLE_EXCLUDED,,PROP_006,SRC_001,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0011,Boiling_Point,REJECTED,L2_VENDOR_CATALOG_INSUFFICIENT,,PROP_037,SRC_NIST_SRD69,Grade_D_Catalog_Or_Qualitative,"[""Pure_Molecule"", """", """", null, 98.7]",,98.7,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0009,Boiling_Point,REJECTED,L1_MOCK_EXCLUDED,,PROP_007,SRC_003,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Distillation"", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0009,Boiling_Point,REJECTED,L1_MOCK_EXCLUDED,,PROP_008,SRC_004,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", ""Group_Contribution_QSPR"", """", null, null]",,,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0002,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0003,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0004,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0005,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0006,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0007,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0008,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0009,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0012,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0013,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0014,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0015,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0016,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0017,Decomposition_Temperature,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0011,Decomposition_Temperature,REJECTED,L2_QUALITATIVE_THERMAL_INTERVAL,,PROP_044,SRC_NLM_HSDB,Grade_D_Catalog_Or_Qualitative,"[""Pure_Molecule"", ""Thermal_Decomposition_Onset"", """", null, null]",,,C,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0016,Melting_Point,ADMITTED,ADMITTED_OK,-68.0,PROP_073,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0014,Melting_Point,ADMITTED,ADMITTED_OK,-56.4,PROP_058,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0013,Melting_Point,ADMITTED,ADMITTED_OK,-46.0,PROP_049,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0011,Melting_Point,ADMITTED,ADMITTED_OK,36.4,PROP_040,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Melting_Point,ADMITTED,ADMITTED_OK,-69.21,PROP_026,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0016,Melting_Point,ADMITTED,ADMITTED_OK,-64.05,PROP_072,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Melting_Point,ADMITTED,ADMITTED_OK,-58.0,PROP_027,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0017,Melting_Point,ADMITTED,ADMITTED_OK,1.85,PROP_081,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0015,Melting_Point,ADMITTED,ADMITTED_OK,28.46,PROP_065,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0011,Melting_Point,ADMITTED,ADMITTED_OK,36.32,PROP_039,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", ""Triple_Point_Cell"", """", null, null]",,,C,ADMITTED,False,high_temperature,ADMITTED
+MOL_0002,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0005,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0006,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0007,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0008,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0009,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0012,Melting_Point,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0003,Melting_Point,REJECTED,L2_UNRESOLVED_DATA_CONFLICT,,PROP_016,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", null, 101.325]",,101.325,C,INSUFFICIENT_EVIDENCE,True,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0003,Melting_Point,REJECTED,L2_UNRESOLVED_DATA_CONFLICT,,PROP_015,SRC_NIST_SRD69,Grade_B_Evaluated_Or_Cited_DB,"[""Pure_Molecule"", """", """", null, null]",,,C,INSUFFICIENT_EVIDENCE,True,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0017,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.0003,PROP_083,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0014,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.02,PROP_060,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0013,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.11,PROP_051,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0016,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.33,PROP_074,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Vapor_Pressure,ADMITTED,ADMITTED_OK,6.399474,PROP_028,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0017,Vapor_Pressure,ADMITTED,ADMITTED_OK,9.1e-05,PROP_082,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0011,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.001307,PROP_041,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0014,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.051996,PROP_059,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0013,Vapor_Pressure,ADMITTED,ADMITTED_OK,0.113324,PROP_050,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0003,Vapor_Pressure,ADMITTED,ADMITTED_OK,7.38126,PROP_017,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0003,Vapor_Pressure,ADMITTED,ADMITTED_OK,7.4,PROP_018,SRC_ILO_ICSC,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,ADMITTED,False,high_temperature,ADMITTED
+MOL_0002,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0005,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0007,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0008,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0009,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0012,Vapor_Pressure,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0015,Vapor_Pressure,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_066,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 118.0, null]",118.0,,kPa,CONDITION_MISMATCH,False,high_temperature,CONDITION_MISMATCH
+MOL_0006,Vapor_Pressure,REJECTED,L2_PENDING_VERIFICATION,,PROP_036,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,kPa,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0015,Vapor_Pressure,REJECTED,L1_DATA_TYPE_NOT_ALLOWED,,PROP_067,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Extrapolated_Vapor_Pressure"", """", 27.6, null]",27.6,,kPa,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0003,Viscosity,ADMITTED,ADMITTED_OK,0.59,PROP_023,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0003,Viscosity,ADMITTED,ADMITTED_OK,0.664,PROP_022,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0016,Viscosity,ADMITTED,ADMITTED_OK,1.089,PROP_078,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0017,Viscosity,ADMITTED,ADMITTED_OK,9.1,PROP_086,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0004,Viscosity,ADMITTED,ADMITTED_OK,0.46,PROP_032,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0015,Viscosity,ADMITTED,ADMITTED_OK,10.34,PROP_070,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 30.0, null]",30.0,,mPa*s,ADMITTED,False,high_temperature,ADMITTED
+MOL_0002,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0005,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0006,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0007,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0008,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0009,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0012,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0014,Viscosity,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_temperature,MISSING_DATA
+MOL_0013,Viscosity,REJECTED,L2_PENDING_VERIFICATION,,PROP_055,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,mPa*s,INSUFFICIENT_EVIDENCE,False,high_temperature,INSUFFICIENT_EVIDENCE
+MOL_0011,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_047,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 40.0, null]",40.0,,mPa*s,CONDITION_MISMATCH,False,high_temperature,CONDITION_MISMATCH
+MOL_0017,Viscosity,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_087,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 70.0, null]",70.0,,mPa*s,CONDITION_MISMATCH,False,high_temperature,CONDITION_MISMATCH
+MOL_0014,Dielectric_Constant,ADMITTED,ADMITTED_OK,13.2,PROP_062,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,dimensionless,ADMITTED,False,high_voltage,ADMITTED
+MOL_0004,Dielectric_Constant,ADMITTED,ADMITTED_OK,7.2,PROP_031,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,dimensionless,ADMITTED,False,high_voltage,ADMITTED
+MOL_0015,Dielectric_Constant,ADMITTED,ADMITTED_OK,43.3,PROP_069,SRC_NLM_HSDB,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 30.0, null]",30.0,,dimensionless,ADMITTED,False,high_voltage,ADMITTED
+MOL_0003,Dielectric_Constant,ADMITTED,ADMITTED_OK,3.107,PROP_021,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", ""Capacitance_Permittivity"", """", 25.0, null]",25.0,,dimensionless,ADMITTED,False,high_voltage,ADMITTED
+MOL_0002,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0005,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0006,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0007,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0008,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0009,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0012,Dielectric_Constant,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0016,Dielectric_Constant,REJECTED,L2_PENDING_VERIFICATION,,PROP_079,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 20.0, null]",20.0,,dimensionless,INSUFFICIENT_EVIDENCE,False,high_voltage,INSUFFICIENT_EVIDENCE
+MOL_0013,Dielectric_Constant,REJECTED,L2_PENDING_VERIFICATION,,PROP_054,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,dimensionless,INSUFFICIENT_EVIDENCE,False,high_voltage,INSUFFICIENT_EVIDENCE
+MOL_0017,Dielectric_Constant,REJECTED,L2_PENDING_VERIFICATION,,PROP_089,SRC_SEC_UNCHECKED,Grade_E_Unverified_Or_Invalid,"[""Pure_Molecule"", """", """", 25.0, null]",25.0,,dimensionless,INSUFFICIENT_EVIDENCE,False,high_voltage,INSUFFICIENT_EVIDENCE
+MOL_0011,Dielectric_Constant,REJECTED,L3_TEMPERATURE_MISMATCH,,PROP_046,SRC_XU_2004,Grade_C_Verified_Secondary_DB,"[""Pure_Molecule"", """", """", 40.0, null]",40.0,,dimensionless,CONDITION_MISMATCH,False,high_voltage,CONDITION_MISMATCH
+MOL_0002,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0003,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0004,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0005,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0006,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0007,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0008,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0009,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0011,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0012,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0013,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0014,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0015,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0016,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+MOL_0017,Donor_Number,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+FORM_TEST_01,Oxidation_Stability,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA
+FORM_REF_01,Oxidation_Stability,MISSING_DATA,NO_RECORD,,,,,,,,,MISSING_DATA,False,high_voltage,MISSING_DATA

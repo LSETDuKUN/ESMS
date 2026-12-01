@@ -1,0 +1,22 @@
+{
+  "molecules.csv": {
+    "sha256": "d2eb176cbfadf40d64714e3cd1cfc6217e0e5a259e7442e0a69da12699e3e42b",
+    "bytes": 7796
+  },
+  "formulations.csv": {
+    "sha256": "fc0730fd27eef4d37bb478ee40bb3ac31755f29b1ced91d09ab814eb43c6ce7c",
+    "bytes": 722
+  },
+  "properties.csv": {
+    "sha256": "f7555a8ebe6329cdde14294ab5aca9e8affdb95860b9e8f7740349df42502924",
+    "bytes": 27054
+  },
+  "sources.csv": {
+    "sha256": "e6f86ddcc7079db53c9c20bd3189e33f9941da93be7127e7e2de965d63b8a825",
+    "bytes": 3973
+  },
+  "stage3_2_pilot_properties.csv": {
+    "sha256": "13f6870231f3387eadad836450497bba2a86de1d5ee20fe4eeb8e27797348f77",
+    "bytes": 13892
+  }
+}

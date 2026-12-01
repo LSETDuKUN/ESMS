@@ -1,0 +1,12 @@
+﻿Descriptor,Molecular_Weight,Exact_Mass,TPSA,HBA,RDKit_Crippen_LogP,Rotatable_Bonds,Heavy_Atom_Count,Ring_Count,Fraction_Csp3,Bertz_CT,RDKit_VdW_Volume_3D
+Molecular_Weight,15,15,15,15,15,15,15,15,15,15,15
+Exact_Mass,15,15,15,15,15,15,15,15,15,15,15
+TPSA,15,15,15,15,15,15,15,15,15,15,15
+HBA,15,15,15,15,15,15,15,15,15,15,15
+RDKit_Crippen_LogP,15,15,15,15,15,15,15,15,15,15,15
+Rotatable_Bonds,15,15,15,15,15,15,15,15,15,15,15
+Heavy_Atom_Count,15,15,15,15,15,15,15,15,15,15,15
+Ring_Count,15,15,15,15,15,15,15,15,15,15,15
+Fraction_Csp3,15,15,15,15,15,15,15,15,15,15,15
+Bertz_CT,15,15,15,15,15,15,15,15,15,15,15
+RDKit_VdW_Volume_3D,15,15,15,15,15,15,15,15,15,15,15

@@ -1,0 +1,9 @@
+﻿numpy==2.5.5
+pandas==3.1.1
+pillow==13.0.0
+python-dateutil==4.0.0
+PyYAML==6.0.4
+rdkit==2026.9.3
+tzdata==2026.6
+matplotlib==3.11.2
+scikit-learn==1.9.1

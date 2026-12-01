@@ -1,0 +1,13 @@
+﻿Test_ID,Test_Group,Name,Aliases,CAS,Input_SMILES,Expected_Formula,Target_Tags,Test_Purpose,Notes
+T001,T001-T003_Structure_Parsing,Ethanol,Ethyl alcohol; EtOH,64-17-5,CCO,C2H6O,Teaching_Demo,基础链状结构、名称与分子式解析,教学基准分子
+T002,T001-T003_Structure_Parsing,Propylene carbonate,"PC; 4-Methyl-1,3-dioxolan-2-one",108-32-7,CC1COC(=O)O1,C4H6O3,Baseline_Reference; High_Temperature,环状结构、杂环与分子式解析,传统碳酸酯基准分子
+T003,T001-T003_Structure_Parsing,Dimethyl carbonate,DMC,616-38-6,O=C(OC)OC,C3H6O3,Baseline_Reference,非标准写法SMILES规范化与分子式解析,输入非规范SMILES验证标准化能力并保留Raw_SMILES
+T004,T004-T006_Functional_Groups,"1,2-Dimethoxyethane",DME; Monoglyme,110-71-4,COCCOC,C4H10O2,Baseline_Reference,醚类官能团识别,应命中FG_003(Ether)且不误判为酯
+T005,T004-T006_Functional_Groups,Ethyl acetate,EA; Ethyl ethanoate,141-78-6,CCOC(=O)C,C4H8O2,Low_Temp_Reference,官能团边界：羧酸酯与醚/碳酸酯区分,含C-O-C片段但属于羧酸酯FG_002，不应误判为醚FG_003或碳酸酯FG_001
+T006,T004-T006_Functional_Groups,Diethyl ethylphosphonate,DEEP,78-38-6,CCOP(=O)(CC)OCC,C6H15O3P,Flame_Retardant; High_Temperature,官能团边界：膦酸酯与磷酸酯/醚区分,含P-C键应命中膦酸酯FG_005，不应误判为磷酸酯FG_004或醚FG_003
+T007,T007-T009_Deduplication,Glyme,Ethylene glycol dimethyl ether,110-71-4,C(COC)OC,C4H10O2,Li_Metal_Reference,重复结构识别：同分子异名且异构写法SMILES,与T004具有相同InChIKey，应合并别名与多目标标签而不新增分子计数
+T008,T007-T009_Deduplication,Carbonic acid dimethyl ester,Methyl carbonate,616-38-6,COC(=O)OC,C3H6O3,High_Voltage,重复结构识别：同分子不同命名与不同SMILES写法,与T003具有相同InChIKey，应合并别名与目标标签而不重复入库
+T009,T007-T009_Deduplication,"1,3-Dioxolane",DOL,646-06-0,C1COCO1,C3H6O2,Baseline_Reference; Li_Metal_Reference,去重边界：结构相近环缩醛独立保留,与T004同属醚类但InChIKey不同，应作为独立分子保留
+T010,T010-T012_Properties_Units,Succinonitrile,SN; Butanedinitrile,110-61-2,N#CCCC#N,C4H4N2,High_Voltage; High_Temperature,缺失实验数据不编造与温度单位换算(K->C),测试沸点K转C及闪点缺失保留为空/标记缺失
+T011,T010-T012_Properties_Units,Dimethyl sulfone,DMSO2; Methylsulfonylmethane,67-71-0,CS(=O)(=O)C,C2H6O2S,High_Voltage; High_Temperature,同一性质多来源并存及实验/预测/计算值区分,测试Experimental/Predicted/Calculated三类数据隔离并存
+T012,T010-T012_Properties_Units,"2,2,2-Trifluoroethanol",TFE,75-89-8,OCC(F)(F)F,C2H3F3O,Fluorinated_Reference; Flame_Retardant,含氟+醇多官能团追溯与多单位换算(F->C及mmHg->kPa),测试多规则追溯(FG_009+FG_010)、单位标准化及缺失电化学窗口标记

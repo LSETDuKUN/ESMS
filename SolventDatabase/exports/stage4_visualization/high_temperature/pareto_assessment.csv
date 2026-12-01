@@ -1,0 +1,16 @@
+﻿Entity_ID,Pareto_Status,Explanation,Complete_Selected_Metrics
+MOL_0017,INSUFFICIENT_COMPARABLE_CANDIDATES,"Decomposition_Temperature (NO_RECORD), Vapor_Pressure (L3_TEMPERATURE_MISMATCH)",False
+MOL_0015,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (多个独立值或条件), Decomposition_Temperature (NO_RECORD), Vapor_Pressure (L1_DATA_TYPE_NOT_ALLOWED, L3_TEMPERATURE_MISMATCH), Viscosity (L3_TEMPERATURE_MISMATCH)",False
+MOL_0011,INSUFFICIENT_COMPARABLE_CANDIDATES,"Decomposition_Temperature (L2_QUALITATIVE_THERMAL_INTERVAL), Melting_Point (多个独立值或条件), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (L3_TEMPERATURE_MISMATCH)",False
+MOL_0014,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (多个独立值或条件), Decomposition_Temperature (NO_RECORD), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (NO_RECORD)",False
+MOL_0006,INSUFFICIENT_COMPARABLE_CANDIDATES,"Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (L2_PENDING_VERIFICATION), Viscosity (NO_RECORD)",False
+MOL_0013,INSUFFICIENT_COMPARABLE_CANDIDATES,"Decomposition_Temperature (NO_RECORD), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (L2_PENDING_VERIFICATION)",False
+MOL_0016,INSUFFICIENT_COMPARABLE_CANDIDATES,"Decomposition_Temperature (NO_RECORD), Melting_Point (多个独立值或条件), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (L3_TEMPERATURE_MISMATCH)",False
+MOL_0003,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (多个独立值或条件), Decomposition_Temperature (NO_RECORD), Melting_Point (L2_UNRESOLVED_DATA_CONFLICT), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (L3_TEMPERATURE_MISMATCH)",False
+MOL_0004,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (多个独立值或条件), Decomposition_Temperature (NO_RECORD), Melting_Point (多个独立值或条件), Vapor_Pressure (L3_TEMPERATURE_MISMATCH), Viscosity (L3_TEMPERATURE_MISMATCH)",False
+MOL_0005,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (NO_RECORD), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False
+MOL_0007,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (NO_RECORD), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False
+MOL_0012,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (NO_RECORD), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False
+MOL_0002,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (L1_TEST_SAMPLE_EXCLUDED), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False
+MOL_0008,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (L1_TEST_SAMPLE_EXCLUDED), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False
+MOL_0009,INSUFFICIENT_COMPARABLE_CANDIDATES,"Boiling_Point (L1_MOCK_EXCLUDED, L1_TEST_SAMPLE_EXCLUDED), Decomposition_Temperature (NO_RECORD), Melting_Point (NO_RECORD), Vapor_Pressure (NO_RECORD), Viscosity (NO_RECORD)",False

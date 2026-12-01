@@ -1,0 +1,289 @@
+# 官能团识别规则配置表 (Functional Group Recognition Rules)
+# 注意：
+# 1. 官能团识别不等于最终电解液化学适用性分类，仅用于结构特征标注与规则追溯。
+# 2. 每条规则均包含：Rule_ID、类别名称、SMARTS定义、排除条件、适用范围、已知正例和易混淆反例。
+# 3. 底部 multi_group_test_cases 专门验证同一分子包含多个目标官能团时的复合识别准确性。
+
+version: "2.0"
+rules:
+  - rule_id: "FG_001"
+    category: "Carbonate_Ester"
+    label_zh: "碳酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[#6][OX2][CX3](=O)[OX2][#6]"
+    exclude_smarts: []
+    scope: "链状或环状有机碳酸酯（含 O-C(=O)-O 骨架且两侧连碳）"
+    positive_examples:
+      - name: "Dimethyl carbonate"
+        smiles: "COC(=O)OC"
+      - name: "Propylene carbonate"
+        smiles: "CC1COC(=O)O1"
+      - name: "Fluoroethylene carbonate"
+        smiles: "O=C1OCC(F)O1"
+    negative_examples:
+      - name: "Ethyl acetate"
+        smiles: "CCOC(=O)C"
+      - name: "1,2-Dimethoxyethane"
+        smiles: "COCCOC"
+      - name: "1,3-Dioxolane"
+        smiles: "C1COCO1"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_002"
+    category: "Carboxylic_Ester"
+    label_zh: "羧酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[#6][CX3](=O)[OX2][#6]"
+    exclude_smarts:
+      - "[OX2][CX3](=O)[OX2]"
+    scope: "普通羧酸酯（含 C-C(=O)-O-C，排除碳酸酯结构）"
+    positive_examples:
+      - name: "Ethyl acetate"
+        smiles: "CCOC(=O)C"
+      - name: "Methyl propionate"
+        smiles: "CCC(=O)OC"
+    negative_examples:
+      - name: "Dimethyl carbonate"
+        smiles: "COC(=O)OC"
+      - name: "Propylene carbonate"
+        smiles: "CC1COC(=O)O1"
+      - name: "1,2-Dimethoxyethane"
+        smiles: "COCCOC"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_003"
+    category: "Ether"
+    label_zh: "醚类"
+    recognition_method: "SMARTS"
+    smarts: "[#6;!$([#6]=O)][OX2][#6;!$([#6]=O)]"
+    exclude_smarts: []
+    scope: "链状醚、环醚及缩醛结构（氧原子两侧均为非羰基碳原子，自动排除羧酸酯、碳酸酯与有机磷/硫酯键）"
+    positive_examples:
+      - name: "1,2-Dimethoxyethane"
+        smiles: "COCCOC"
+      - name: "1,3-Dioxolane"
+        smiles: "C1COCO1"
+      - name: "1,1,2,2-Tetrafluoroethyl-2,2,3,3-tetrafluoropropyl ether"
+        smiles: "FC(F)C(F)(F)OCC(F)(F)C(F)F"
+    negative_examples:
+      - name: "Ethyl acetate"
+        smiles: "CCOC(=O)C"
+      - name: "Ethylene carbonate"
+        smiles: "O=C1OCCO1"
+      - name: "Trimethyl phosphate"
+        smiles: "COP(=O)(OC)OC"
+      - name: "Trimethyl phosphite"
+        smiles: "COP(OC)OC"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_004"
+    category: "Phosphate_Ester"
+    label_zh: "磷酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[OX1]=[PX4]([OX2][#6])([OX2][#6])[OX2][#6]"
+    exclude_smarts:
+      - "[PX4][#6]"
+    scope: "五价正磷酸三酯结构 P(=O)(OR)3，严格要求含 P=O 且无直接 P-C 键（区分膦酸酯、次膦酸酯与亚磷酸酯）"
+    positive_examples:
+      - name: "Trimethyl phosphate"
+        smiles: "COP(=O)(OC)OC"
+      - name: "Triethyl phosphate"
+        smiles: "CCOP(=O)(OCC)OCC"
+      - name: "Tris(2,2,2-trifluoroethyl) phosphate"
+        smiles: "FC(F)(F)COP(=O)(OCC(F)(F)F)OCC(F)(F)F"
+    negative_examples:
+      - name: "Diethyl ethylphosphonate"
+        smiles: "CCOP(=O)(CC)OCC"
+      - name: "Methyl diethylphosphinate"
+        smiles: "CCOP(=O)(CC)CC"
+      - name: "Trimethyl phosphite"
+        smiles: "COP(OC)OC"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_005"
+    category: "Phosphonate_Ester"
+    label_zh: "膦酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[OX1]=[PX4]([#6])([OX2][#6])[OX2][#6]"
+    exclude_smarts: []
+    scope: "五价膦酸酯结构 RP(=O)(OR')2，精确含 1 个直接 P-C 键及 2 个 P-O-C 酯键"
+    positive_examples:
+      - name: "Diethyl ethylphosphonate"
+        smiles: "CCOP(=O)(CC)OCC"
+      - name: "Dimethyl methylphosphonate"
+        smiles: "COP(=O)(C)OC"
+    negative_examples:
+      - name: "Trimethyl phosphate"
+        smiles: "COP(=O)(OC)OC"
+      - name: "Ethyl dimethylphosphinate"
+        smiles: "CCOP(=O)(C)C"
+      - name: "Trimethyl phosphite"
+        smiles: "COP(OC)OC"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_006"
+    category: "Nitrile"
+    label_zh: "腈类"
+    recognition_method: "SMARTS"
+    smarts: "[#6][CX2]#[NX1]"
+    exclude_smarts: []
+    scope: "单腈或二腈有机分子（含 -C#N 基团）"
+    positive_examples:
+      - name: "Succinonitrile"
+        smiles: "N#CCCC#N"
+      - name: "Acetonitrile"
+        smiles: "CC#N"
+    negative_examples:
+      - name: "Ethanol"
+        smiles: "CCO"
+      - name: "N,N-Dimethylmethanesulfonamide"
+        smiles: "CN(C)S(=O)(=O)C"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_007"
+    category: "Sulfone"
+    label_zh: "砜类"
+    recognition_method: "SMARTS"
+    smarts: "[#6][SX4](=[OX1])(=[OX1])[#6]"
+    exclude_smarts: []
+    scope: "两侧均直接连碳的有机砜类 R-SO2-R'（与磺酰胺、磺酸酯、硫酸酯严格区分）"
+    positive_examples:
+      - name: "Dimethyl sulfone"
+        smiles: "CS(=O)(=O)C"
+      - name: "Sulfolane"
+        smiles: "O=S1(=O)CCCC1"
+    negative_examples:
+      - name: "Dimethyl sulfoxide"
+        smiles: "CS(=O)C"
+      - name: "N,N-Dimethylmethanesulfonamide"
+        smiles: "CN(C)S(=O)(=O)C"
+      - name: "N,N-Dimethyltrifluoromethanesulfonamide"
+        smiles: "CN(C)S(=O)(=O)C(F)(F)F"
+      - name: "Dimethyl sulfate"
+        smiles: "COS(=O)(=O)OC"
+      - name: "Methyl methanesulfonate"
+        smiles: "COS(=O)(=O)C"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_008"
+    category: "Sulfonamide"
+    label_zh: "磺酰胺"
+    recognition_method: "SMARTS"
+    smarts: "[SX4](=[OX1])(=[OX1])([#7])[#6,#9,#7]"
+    exclude_smarts: []
+    scope: "含 S(=O)2-N 键的有机磺酰胺、氟磺酰胺或磺酰亚胺类结构"
+    positive_examples:
+      - name: "N,N-Dimethylmethanesulfonamide"
+        smiles: "CN(C)S(=O)(=O)C"
+      - name: "Dimethylsulfamoyl fluoride"
+        smiles: "CN(C)S(=O)(=O)F"
+      - name: "N,N-Dimethyltrifluoromethanesulfonamide"
+        smiles: "CN(C)S(=O)(=O)C(F)(F)F"
+    negative_examples:
+      - name: "Dimethyl sulfone"
+        smiles: "CS(=O)(=O)C"
+      - name: "Sulfolane"
+        smiles: "O=S1(=O)CCCC1"
+      - name: "Dimethyl sulfate"
+        smiles: "COS(=O)(=O)OC"
+      - name: "Methyl methanesulfonate"
+        smiles: "COS(=O)(=O)C"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_009"
+    category: "Fluorinated_Group"
+    label_zh: "含氟基团"
+    recognition_method: "SMARTS"
+    smarts: "[#6,#16,#15]-[FX1]"
+    exclude_smarts: []
+    scope: "含有共价氟原子（C-F、S-F、P-F 等）的分子结构"
+    positive_examples:
+      - name: "2,2,2-Trifluoroethanol"
+        smiles: "OCC(F)(F)F"
+      - name: "Fluoroethylene carbonate"
+        smiles: "O=C1OCC(F)O1"
+    negative_examples:
+      - name: "Ethanol"
+        smiles: "CCO"
+      - name: "Ethylene carbonate"
+        smiles: "O=C1OCCO1"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_010"
+    category: "Hydroxyl_Alcohol"
+    label_zh: "醇羟基"
+    recognition_method: "SMARTS"
+    smarts: "[#6;!$([#6]=O)][OX2H1]"
+    exclude_smarts: []
+    scope: "碳原子上的醇羟基（排除羧酸 -COOH），用于标记含活泼质子的质子性分子"
+    positive_examples:
+      - name: "Ethanol"
+        smiles: "CCO"
+      - name: "2,2,2-Trifluoroethanol"
+        smiles: "OCC(F)(F)F"
+    negative_examples:
+      - name: "1,2-Dimethoxyethane"
+        smiles: "COCCOC"
+      - name: "Acetic acid"
+        smiles: "CC(=O)O"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_011"
+    category: "Phosphite_Ester"
+    label_zh: "亚磷酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[PX3]([OX2][#6])([OX2][#6])[OX2][#6]"
+    exclude_smarts:
+      - "[PX4]"
+    scope: "三价亚磷酸三酯 P(OR)3（无 P=O 双键，与五价磷酸酯/膦酸酯严格区分）"
+    positive_examples:
+      - name: "Trimethyl phosphite"
+        smiles: "COP(OC)OC"
+      - name: "Tris(2,2,2-trifluoroethyl) phosphite"
+        smiles: "FC(F)(F)COP(OCC(F)(F)F)OCC(F)(F)F"
+    negative_examples:
+      - name: "Trimethyl phosphate"
+        smiles: "COP(=O)(OC)OC"
+      - name: "Diethyl ethylphosphonate"
+        smiles: "CCOP(=O)(CC)OCC"
+    validation_status: "人工核验"
+
+  - rule_id: "FG_012"
+    category: "Phosphinate_Ester"
+    label_zh: "次膦酸酯"
+    recognition_method: "SMARTS"
+    smarts: "[OX1]=[PX4]([#6])([#6])[OX2][#6]"
+    exclude_smarts: []
+    scope: "五价次膦酸酯 R2P(=O)(OR')（含 2 个直接 P-C 键与 1 个 P-O-C 酯键，与磷酸酯和膦酸酯区分）"
+    positive_examples:
+      - name: "Ethyl dimethylphosphinate"
+        smiles: "CCOP(=O)(C)C"
+      - name: "Methyl diethylphosphinate"
+        smiles: "COP(=O)(CC)CC"
+    negative_examples:
+      - name: "Trimethyl phosphate"
+        smiles: "COP(=O)(OC)OC"
+      - name: "Diethyl ethylphosphonate"
+        smiles: "CCOP(=O)(CC)OCC"
+    validation_status: "人工核验"
+
+# 复合多官能团分子核验集：确保同一分子含多个目标基团时全部精确命中、零遗漏零多判
+multi_group_test_cases:
+  - name: "Fluoroethylene carbonate (FEC)"
+    smiles: "O=C1OCC(F)O1"
+    expected_rule_ids: ["FG_001", "FG_009"]
+  - name: "Tris(2,2,2-trifluoroethyl) phosphate (TFP)"
+    smiles: "FC(F)(F)COP(=O)(OCC(F)(F)F)OCC(F)(F)F"
+    expected_rule_ids: ["FG_004", "FG_009"]
+  - name: "Dimethylsulfamoyl fluoride (FSA)"
+    smiles: "CN(C)S(=O)(=O)F"
+    expected_rule_ids: ["FG_008", "FG_009"]
+  - name: "N,N-Dimethyltrifluoromethanesulfonamide (DMTMSA)"
+    smiles: "CN(C)S(=O)(=O)C(F)(F)F"
+    expected_rule_ids: ["FG_008", "FG_009"]
+  - name: "Ethylene glycol bis(propionitrile) ether (DENE)"
+    smiles: "N#CCCOCCOCC#N"
+    expected_rule_ids: ["FG_003", "FG_006"]
+  - name: "2,2,2-Trifluoroethanol (TFE)"
+    smiles: "OCC(F)(F)F"
+    expected_rule_ids: ["FG_009", "FG_010"]
