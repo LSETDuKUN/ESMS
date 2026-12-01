@@ -93,7 +93,7 @@ def screen(manager, args):
                 issue = None
                 if entity not in entities or obj not in engine.property_specs[prop]["allowed_measurement_objects"]:
                     issue = ("INVALID_OBJECT_LINK", "研究对象或关联 ID 不匹配")
-                elif (source.get("Verification_Status") != "Verified" or not r["External_Record_ID"] or
+                elif (source.get("Verification_Status") not in {"Verified","Verified_Primary","Verified_Secondary"} or not r["External_Record_ID"] or
                       r["Record_Verification_Status"] not in {"Verified","Verified_Primary","Verified_DB_Record"}):
                     issue = ("SOURCE_NOT_VERIFIED", "缺少已核验来源或具体记录标识")
                 elif r["Record_Verification_Status"] == "Verified_Primary" and r["Provenance_Tier"] != "Primary_Literature":

@@ -24,8 +24,10 @@ class TestLocalFrontier(unittest.TestCase):
         self.assertEqual(set(result.Pareto_Status), {"INSUFFICIENT_COMPARABLE_CANDIDATES"})
         admitted = matrix[(matrix.Status == "ADMITTED") & matrix.Entity_ID.isin(complete.Entity_ID)]
         self.assertEqual(set(admitted[admitted.Property_Name == "Vapor_Pressure"].Temperature_C.astype(float)), {20,25})
-        for key, count in [("Total_Entities",15), ("Entities_With_Any_Admitted_Data",7),
-                           ("Entities_With_Complete_Selected_Metrics",2), ("Entities_With_No_Records",4),
+        registered = SolventDatabaseManager().load_molecules_db()
+        total = (registered.Molecule_Status != "Excluded").sum()
+        for key, count in [("Total_Entities",total), ("Entities_With_Any_Admitted_Data",7),
+                           ("Entities_With_Complete_Selected_Metrics",2), ("Entities_With_No_Records",total - matrix.loc[matrix.Property_ID!="","Entity_ID"].nunique()),
                            ("Entities_With_Rejected_Records",9)]:
             self.assertIn(f"| {key} | {count} |",summary)
         self.assertTrue({"MISSING_DATA","INSUFFICIENT_EVIDENCE","CONDITION_MISMATCH"} <= set(matrix.Outcome))

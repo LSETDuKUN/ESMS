@@ -40,6 +40,16 @@ from .property_collector import (
     PropertyCollectionManager,
 )
 from .pubchem_client import PubChemClient
+from .safe_storage import (
+    REVIEW_HISTORY_COLUMNS,
+    AuditTrailLogger,
+    acquire_db_write_lock,
+    compute_file_sha256,
+    create_db_backup,
+    restore_db_backup,
+    snapshot_core_db_hashes,
+    write_csv_atomic,
+)
 from .screening_admission import (
     EVIDENCE_GRADE_RANK,
     AdmissionTaskSpec,
@@ -93,6 +103,14 @@ __all__ = [
     "merge_semicolon_tags",
     "SolventDatabaseManager",
     "PubChemClient",
+    "REVIEW_HISTORY_COLUMNS",
+    "AuditTrailLogger",
+    "acquire_db_write_lock",
+    "compute_file_sha256",
+    "create_db_backup",
+    "restore_db_backup",
+    "snapshot_core_db_hashes",
+    "write_csv_atomic",
     "PubChemMoleculeSearcher",
     "PubChemImportPipeline",
     "ImportReportBundle",

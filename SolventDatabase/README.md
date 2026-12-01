@@ -150,3 +150,27 @@ python main.py --screen flame_retardant --pareto-mode selected_metrics --metric 
 使用项目虚拟环境并安装 requirements.txt 中的依赖。完整运行用 `python main.py --stage4`。四个独立入口为 `--analyze-descriptors`、`--pca`、`--property-coverage`、`--visualize-screening flame_retardant`。PCA 可用 `--pca-color Functional_Groups`、`Target_Tags` 或 `Molecule_Status`；多标签组合按原样保留。指定已保存的局部筛选时，可附加 `--screening-dir 路径`。
 
 输出位于 exports/stage4_visualization。图以 300 dpi PNG 和矢量 SVG 双格式提供。相关系数按成对有效数据估计，PCA 用配置选中的非恒定列与完整样本重新标准化。载荷图展示单位主轴向量系数。覆盖图使用 Stage 3.3 当前默认任务条件（温度相关性质默认 25 ± 5 °C），筛选散点图取自已保存的指定快照，包含其实际条件。NR 表示未报告。平行坐标与局部 Pareto 使用同一条件组；仅在同组完整对象足够时展示跨分子比较。
+
+---
+
+## Stage 5 可视化科研工作台（第 1–2 批：基础 UI 与候选分子导入核验）
+
+在保留上述全部命令行功能的基础上，新增本地 Streamlit 网页工作台：
+
+### 1. 启动方式
+
+```powershell
+cd f:\ESMS\SolventDatabase
+.\.venv\Scripts\python.exe -m streamlit run app.py
+```
+
+也可直接双击项目根目录的 `start_solvent_database.bat` 一键检查虚拟环境并启动浏览器界面。
+
+### 2. 已开放核心能力（Stage 5.1 & 5.2）
+
+- **01 数据总览 (`Dashboard`)**：只读展示唯一分子规模、研究角色分布（`Candidate` / `Reference` / `Excluded`）、核心实验物性覆盖率、筛选准入状态中文字典与人工审核历史。打开或刷新页面绝不修改任何原始 CSV。
+- **02 分子库管理 (`Molecule Library`)**：
+  1. **已入库分子检索与分层详情卡片**：支持多条件检索、二维结构预览与 PNG 下载、Morgan 指纹相似分子检索，并严格分离纯溶剂实验物性、纯溶剂预测/计算物性与含盐电解液配方/电极界面记录。
+  2. **四通道候选分子导入预演**：支持 `名称/CAS`、`PubChem CID`、`文献 SMILES` 以及 ChemDraw 导出的 `.mol` / `.sdf` 文件（批量导入模板见 `data/templates/molecule_import_template.csv`）。
+  3. **暂存审核与安全入库**：所有候选分子先写入 `data/staging/molecule_import_queue.csv`，支持上传原图与 RDKit 重绘二维结构并排核对、多候选 CID 消歧、人工确认/拒绝及审计留痕（`data/audit/review_history.csv`）；正式入库采用写入前自动快照备份 + 进程文件锁 + UTF-8 BOM 临时文件原子替换 + 幂等防重保护。
+

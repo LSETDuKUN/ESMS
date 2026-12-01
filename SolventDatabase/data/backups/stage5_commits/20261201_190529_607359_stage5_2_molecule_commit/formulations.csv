@@ -1,0 +1,3 @@
+﻿Formulation_ID,Formulation_Name,System_Type,Solvent_Components,Solvent_Ratio,Ratio_Basis,Salt_Type,Salt_Concentration,Concentration_Unit,Additives,Source_ID,Data_Authenticity,Notes
+FORM_TEST_01,1.0 M Salt in TFE (Mock Test Formulation),Electrolyte_Formulation,"MOL_0010:2,2,2-Trifluoroethanol",100,vol%,Generic_Li_Salt_Mock,1.0,M,,SRC_003,Mock_Test_Only,用于承接PROP_012测试记录：将含盐体系氧化电位从纯溶剂分子剥离至配方表
+FORM_REF_01,1.0 M LiPF6 in EC/DMC (1:1 v/v),Electrolyte_Formulation,MOL_0011:Ethylene carbonate; MOL_0003:Dimethyl carbonate,1:1,vol_ratio,LiPF6,1.0,M,,SRC_LOCAL,Benchmark_Template,商业碳酸酯基准电解液配方结构示例（待补充实测文献物性）

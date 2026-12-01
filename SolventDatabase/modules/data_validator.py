@@ -338,6 +338,8 @@ def evaluate_screening_eligibility(
     if any(flag in BASE_SCREENING_BLOCKING_FLAGS for flag in q_list):
         return False
 
+    if source_verification_status in {"Pending_DOI_Check","DOI_Resolved","Relevance_Confirmed","Rejected"}:
+        return False
     if "mock" in source_reliability.lower() or "mock" in source_verification_status.lower():
         return False
     if molecule_status == "Excluded":

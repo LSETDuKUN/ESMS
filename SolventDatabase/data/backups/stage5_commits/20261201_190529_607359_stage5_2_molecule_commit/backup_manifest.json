@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-12-01T19:05:29",
+  "label": "stage5_2_molecule_commit",
+  "files": {
+    "molecules.csv": {
+      "size_bytes": 8450,
+      "sha256": "5f8a753d0522c482446ad0186cc950954f48fa1689eb388510e23de289874a28"
+    },
+    "properties.csv": {
+      "size_bytes": 30963,
+      "sha256": "c4e2c99b94338d2ffa9bc8b2909c3637f3416ca687e56e2335df562062a50167"
+    },
+    "sources.csv": {
+      "size_bytes": 4213,
+      "sha256": "4718398e75c2d92e827576ddd3437b56c457258c3d15c29d7e7c6b46c4a97327"
+    },
+    "formulations.csv": {
+      "size_bytes": 722,
+      "sha256": "fc0730fd27eef4d37bb478ee40bb3ac31755f29b1ced91d09ab814eb43c6ce7c"
+    }
+  }
+}

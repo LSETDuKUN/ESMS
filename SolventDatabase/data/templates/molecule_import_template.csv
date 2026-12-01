@@ -1,0 +1,4 @@
+﻿Name,CAS,PubChem_CID,SMILES,Aliases,Target_Tags,Molecule_Status,Source_DOI,Notes
+Fluoroethylene carbonate,114435-02-8,,,FEC,High_Voltage; Flame_Retardant,Candidate,10.1021/cr500003w,含氟环状碳酸酯成膜共溶剂示例（按名称+CAS检索）
+"Tris(2,2,2-trifluoroethyl) phosphate",358-63-4,,O=P(OCC(F)(F)F)(OCC(F)(F)F)OCC(F)(F)F,TFP,Flame_Retardant; High_Voltage,Candidate,10.1149/1.1553789,含氟磷酸酯阻燃共溶剂示例（提供CAS+SMILES交叉核验）
+"N,N-Dimethyltrifluoromethanesulfonamide",28048-17-1,179504,CN(C)S(=O)(=O)C(F)(F)F,DMTMSA,High_Voltage; High_Temperature; Sulfonamide_Cosolvent,Candidate,10.1038/s41560-020-0667-y,含氟磺酰胺核心参照分子示例（CID+SMILES一致性核验）

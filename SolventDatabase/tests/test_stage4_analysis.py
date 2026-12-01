@@ -29,11 +29,11 @@ class TestStage4(unittest.TestCase):
             run_analysis(db,build_arg_parser().parse_args(["--stage4"]))
             out=db.export_dir/"stage4_visualization"
             mol,x,selected=descriptor_sample(db)
-            active=x[selected].loc[:,x[selected].nunique()>1]
+            active=x[selected].loc[:,x[selected].nunique()>1].dropna()
             weights=pd.read_csv(out/"pca_loadings.csv",index_col=0)
             self.assertEqual(list(weights.index),list(active))
             scores=pd.read_csv(out/"pca_scores.csv",index_col=0)
-            self.assertEqual(scores.Name.to_dict(),mol.Name.to_dict())
+            self.assertEqual(scores.Name.to_dict(),mol.loc[active.index,"Name"].to_dict())
             np.testing.assert_allclose(StandardScaler().fit_transform(active) @ weights,scores[["PC1","PC2"]],atol=1e-9)
             counts=pd.read_csv(out/"property_coverage.csv")
             self.assertTrue((counts.Eligible_Entities==counts[["MISSING_DATA","INSUFFICIENT_EVIDENCE","CONDITION_MISMATCH","ADMITTED"]].sum(axis=1)).all())

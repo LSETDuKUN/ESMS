@@ -1,0 +1,25 @@
+﻿Name,CAS,PubChem_CID,SMILES,Aliases,Target_Tags,Molecule_Status,Source_DOI,Notes
+Fluoroethylene carbonate,114435-02-8,9990373,O=C1OCC(F)O1,FEC,High_Voltage; Flame_Retardant,Candidate,10.1021/cr500003w,含氟环状碳酸酯成膜共溶剂
+"trans-4,5-Difluoroethylene carbonate",311810-76-1,,O=C1O[C@@H](F)[C@H](F)O1,DFEC,High_Voltage,Candidate,10.1016/j.jpowsour.2015.01.065,双氟代环状碳酸酯（含手性中心检视样本）
+"Methyl (2,2,2-trifluoroethyl) carbonate",156783-95-8,,COC(=O)OCC(F)(F)F,FEMC; MTFC,High_Voltage; Flame_Retardant,Candidate,10.1038/s41560-018-0196-y,含氟链状碳酸酯共溶剂
+"Bis(2,2,2-trifluoroethyl) carbonate",1513-87-7,,O=C(OCC(F)(F)F)OCC(F)(F)F,BTFC,High_Voltage; Flame_Retardant,Candidate,10.1149/2.0541908jes,对称双三氟乙基碳酸酯
+"Tris(2,2,2-trifluoroethyl) phosphate",358-63-4,67739,O=P(OCC(F)(F)F)(OCC(F)(F)F)OCC(F)(F)F,TFP,Flame_Retardant; High_Voltage,Candidate,10.1149/1.1553789,经典含氟磷酸酯阻燃共溶剂
+"Tris(2,2,2-trifluoroethyl) phosphite",370-69-4,,FC(F)(F)COP(OCC(F)(F)F)OCC(F)(F)F,TTFPi,High_Voltage; Flame_Retardant,Candidate,10.1016/j.electacta.2014.07.085,含氟亚磷酸酯正极界面稳定共溶剂
+Dimethyl methylphosphonate,756-79-6,,COP(=O)(C)OC,DMMP,Flame_Retardant,Candidate,10.1016/j.jpowsour.2006.10.077,高磷含量膦酸酯阻燃剂
+Diethyl methylphosphonate,683-08-9,,CCOP(=O)(C)OCC,DEMP,Flame_Retardant,Candidate,10.1149/1.2801378,与DEEP对比烷基位阻效应
+Tripropyl phosphate,513-08-6,,CCCOP(=O)(OCCC)OCCC,TPrP,Flame_Retardant; High_Temperature,Candidate,10.1021/cr030203g,中长链磷酸三丙酯
+Tributyl phosphate,126-73-8,,CCCCOP(=O)(OCCCC)OCCCC,TBP,Flame_Retardant; High_Temperature,Candidate,10.1021/cr030203g,高沸点长链磷酸三丁酯
+"Diethyl (2,2,2-trifluoroethyl)phosphonate",,,CCOP(=O)(CC(F)(F)F)OCC,DETFEP,Flame_Retardant; High_Voltage,Candidate,10.1002/aenm.202100884,含氟烷基膦酸酯共溶剂（文献SMILES导入）
+"Bis(2,2,2-trifluoroethyl) methylphosphonate",,,CP(=O)(OCC(F)(F)F)OCC(F)(F)F,BTFEMP,Flame_Retardant; High_Voltage,Candidate,10.1016/j.ensm.2021.04.012,氟代烷氧基膦酸酯共溶剂
+"1,1,2,2-Tetrafluoroethyl 2,2,3,3-tetrafluoropropyl ether",16627-68-2,,FC(F)C(F)(F)OCC(F)(F)C(F)F,TTE,High_Voltage; Flame_Retardant,Candidate,10.1016/j.joule.2019.03.028,局部高浓电解液经典氢氟醚稀释剂
+"Bis(2,2,2-trifluoroethyl) ether",333-36-8,,FC(F)(F)COCC(F)(F)F,BTFE,High_Voltage; Flame_Retardant,Candidate,10.1038/ncomms15106,对称弱溶剂化氢氟醚
+"1,2-Diethoxyethane",629-14-1,,CCOCCOCC,DEE,Sulfonamide_Cosolvent,Candidate,10.1038/s41560-021-00962-y,弱溶剂化链状二乙氧基乙烷
+Triethylene glycol dimethyl ether,112-49-2,,COCCOCCOCCOC,Triglyme; G3,High_Temperature; Baseline_Reference,Reference,10.1021/cr030203g,三乙二醇二甲醚高沸点醚基准
+Tetraethylene glycol dimethyl ether,143-24-8,,COCCOCCOCCOCCOC,Tetraglyme; G4,High_Temperature; Baseline_Reference,Reference,10.1021/cr030203g,四乙二醇二甲醚高沸点醚基准
+Ethyl methyl sulfone,594-43-4,,CCS(=O)(=O)C,EMS,High_Voltage; High_Temperature,Candidate,10.1149/1.1393348,链状不对称砜耐高压溶剂
+Dipropyl sulfone,598-03-8,,CCCS(=O)(=O)CCC,DPrS,High_Voltage; High_Temperature,Candidate,10.1021/cr030203g,链状对称二丙基砜
+Succinonitrile,110-61-2,,N#CCCC#N,SN,High_Voltage; High_Temperature,Candidate,10.1038/nmat1267,丁二腈高电压共溶剂/塑性晶体
+Glutaronitrile,544-13-8,,N#CCCCC#N,GN,High_Voltage; High_Temperature,Candidate,10.1016/j.jpowsour.2009.02.070,戊二腈液态高电压二腈共溶剂
+Pimelonitrile,646-20-8,,N#CCCCCCC#N,PN,High_Voltage; High_Temperature,Candidate,10.1016/j.electacta.2011.03.050,庚二腈长链二腈共溶剂
+"N,N-Dimethyltrifluoromethanesulfonamide",,,CN(C)S(=O)(=O)C(F)(F)F,DMTMSA,High_Voltage; High_Temperature; Sulfonamide_Cosolvent,Candidate,10.1038/s41560-020-0667-y,含氟磺酰胺核心参照分子
+"N,N-Dimethylsulfamoyl fluoride",13360-57-1,,CN(C)S(=O)(=O)F,FSA,High_Voltage; Sulfonamide_Cosolvent,Candidate,10.1039/C8EE02601G,氟磺酰胺代表分子（与DMTMSA对照）

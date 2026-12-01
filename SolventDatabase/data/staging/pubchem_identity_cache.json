@@ -1,0 +1,235 @@
+{
+  "535ca46efae1a89a4d4cc24a": {
+    "status": "matched_unique",
+    "Candidate_ID": "MQ_0001",
+    "Matched_By": "Name",
+    "PubChem_Record": {
+      "CID": 120216,
+      "Title": "Sulfamoyl fluoride, N,N-dimethyl-",
+      "IUPACName": "N,N-dimethylsulfamoyl fluoride",
+      "MolecularFormula": "C2H6FNO2S",
+      "PubChem_SMILES": "CN(C)S(=O)(=O)F",
+      "PubChem_Connectivity_SMILES": "CN(C)S(=O)(=O)F",
+      "InChI": "InChI=1S/C2H6FNO2S/c1-4(2)7(3,5)6/h1-2H3",
+      "InChIKey": "NNOYMOQFZUUTHQ-UHFFFAOYSA-N",
+      "PubChem_URL": "https://pubchem.ncbi.nlm.nih.gov/compound/120216",
+      "Retrieved_At_UTC": "2026-12-01T10:48:40Z"
+    },
+    "Parsed": {
+      "is_valid": true,
+      "error": "",
+      "Name": "N,N-dimethylsulfamoyl fluoride",
+      "Aliases": [
+        "Sulfamoyl fluoride, N,N-dimethyl-",
+        "FSA",
+        "Dimethylsulfamoyl fluoride",
+        "N,N-Dimethylsulfamyl fluoride",
+        "Sulfamoyl fluoride, dimethyl-"
+      ],
+      "Aliases_Str": "Sulfamoyl fluoride, N,N-dimethyl-; FSA; Dimethylsulfamoyl fluoride; N,N-Dimethylsulfamyl fluoride; Sulfamoyl fluoride, dimethyl-",
+      "CAS": "354-44-9",
+      "CAS_Valid": true,
+      "Raw_SMILES": "CN(C)S(=O)(=O)F",
+      "Input_Structure": "CN(C)S(=O)(=O)F",
+      "Canonical_SMILES": "CN(C)S(=O)(=O)F",
+      "Tautomer_Canonical_SMILES": "CN(C)S(=O)(=O)F",
+      "InChI": "InChI=1S/C2H6FNO2S/c1-4(2)7(3,5)6/h1-2H3",
+      "InChIKey": "NNOYMOQFZUUTHQ-UHFFFAOYSA-N",
+      "InChIKey_Connectivity": "NNOYMOQFZUUTHQ",
+      "Formula": "C2H6FNO2S",
+      "Structure_Flags": "Neutral_Single_Component",
+      "State_Detail": {
+        "fragment_count": 1,
+        "formal_charge": 0,
+        "assigned_stereo_centers": 0,
+        "unassigned_stereo_centers": 0,
+        "tautomer_canonical_smiles": "CN(C)S(=O)(=O)F",
+        "is_noncanonical_tautomer": false,
+        "structure_flags": [
+          "Neutral_Single_Component"
+        ],
+        "structure_flags_str": "Neutral_Single_Component"
+      }
+    },
+    "Target_Tags": "High_Voltage",
+    "Category_Hint": "",
+    "Notes": "高压磺酰胺类溶剂鼻祖",
+    "from_cache": false,
+    "Cached_At_UTC": "2026-12-01T10:48:41Z"
+  },
+  "33588700fed0072d46e5b991": {
+    "status": "matched_unique",
+    "Candidate_ID": "MQ_0002",
+    "Matched_By": "Name+CAS_Verified",
+    "PubChem_Record": {
+      "CID": 2769656,
+      "Title": "1,3-Dioxolan-2-one, 4-fluoro-",
+      "IUPACName": "4-fluoro-1,3-dioxolan-2-one",
+      "MolecularFormula": "C3H3FO3",
+      "PubChem_SMILES": "C1C(OC(=O)O1)F",
+      "PubChem_Connectivity_SMILES": "C1C(OC(=O)O1)F",
+      "InChI": "InChI=1S/C3H3FO3/c4-2-1-6-3(5)7-2/h2H,1H2",
+      "InChIKey": "SBLRHMKNNHXPHG-UHFFFAOYSA-N",
+      "PubChem_URL": "https://pubchem.ncbi.nlm.nih.gov/compound/2769656",
+      "Retrieved_At_UTC": "2026-12-01T11:01:07Z"
+    },
+    "Parsed": {
+      "is_valid": true,
+      "error": "",
+      "Name": "Fluoroethylene carbonate",
+      "Aliases": [
+        "1,3-Dioxolan-2-one, 4-fluoro-",
+        "4-fluoro-1,3-dioxolan-2-one",
+        "FEC",
+        "RefChem:414857",
+        "DTXCID801028138"
+      ],
+      "Aliases_Str": "1,3-Dioxolan-2-one, 4-fluoro-; 4-fluoro-1,3-dioxolan-2-one; FEC; RefChem:414857; DTXCID801028138",
+      "CAS": "114435-02-8",
+      "CAS_Valid": true,
+      "Raw_SMILES": "C1C(OC(=O)O1)F",
+      "Input_Structure": "C1C(OC(=O)O1)F",
+      "Canonical_SMILES": "O=C1OCC(F)O1",
+      "Tautomer_Canonical_SMILES": "O=C1OCC(F)O1",
+      "InChI": "InChI=1S/C3H3FO3/c4-2-1-6-3(5)7-2/h2H,1H2",
+      "InChIKey": "SBLRHMKNNHXPHG-UHFFFAOYSA-N",
+      "InChIKey_Connectivity": "SBLRHMKNNHXPHG",
+      "Formula": "C3H3FO3",
+      "Structure_Flags": "Stereo_Unspecified(1)",
+      "State_Detail": {
+        "fragment_count": 1,
+        "formal_charge": 0,
+        "assigned_stereo_centers": 0,
+        "unassigned_stereo_centers": 1,
+        "tautomer_canonical_smiles": "O=C1OCC(F)O1",
+        "is_noncanonical_tautomer": false,
+        "structure_flags": [
+          "Stereo_Unspecified(1)"
+        ],
+        "structure_flags_str": "Stereo_Unspecified(1)"
+      }
+    },
+    "Target_Tags": "High_Voltage; Flame_Retardant",
+    "Category_Hint": "",
+    "Notes": "含氟环状碳酸酯成膜共溶剂示例（按名称+CAS检索）",
+    "from_cache": false,
+    "Cached_At_UTC": "2026-12-01T11:01:08Z"
+  },
+  "bc1843dfe30d157bb42ffe0e": {
+    "status": "matched_unique",
+    "Candidate_ID": "MQ_0003",
+    "Matched_By": "Name+CAS_Verified",
+    "PubChem_Record": {
+      "CID": 303454,
+      "Title": "Tris(2,2,2-Trifluoroethyl) phosphate",
+      "IUPACName": "tris(2,2,2-trifluoroethyl) phosphate",
+      "MolecularFormula": "C6H6F9O4P",
+      "PubChem_SMILES": "C(C(F)(F)F)OP(=O)(OCC(F)(F)F)OCC(F)(F)F",
+      "PubChem_Connectivity_SMILES": "C(C(F)(F)F)OP(=O)(OCC(F)(F)F)OCC(F)(F)F",
+      "InChI": "InChI=1S/C6H6F9O4P/c7-4(8,9)1-17-20(16,18-2-5(10,11)12)19-3-6(13,14)15/h1-3H2",
+      "InChIKey": "ZMQDTYVODWKHNT-UHFFFAOYSA-N",
+      "PubChem_URL": "https://pubchem.ncbi.nlm.nih.gov/compound/303454",
+      "Retrieved_At_UTC": "2026-12-01T11:01:22Z"
+    },
+    "Parsed": {
+      "is_valid": true,
+      "error": "",
+      "Name": "Tris(2,2,2-trifluoroethyl) phosphate",
+      "Aliases": [
+        "TFP",
+        "RefChem:900142",
+        "DTXCID60258626",
+        "807-105-8",
+        "Tris(2,2,2-trifluoroethyl)phosphate"
+      ],
+      "Aliases_Str": "TFP; RefChem:900142; DTXCID60258626; 807-105-8; Tris(2,2,2-trifluoroethyl)phosphate",
+      "CAS": "358-63-4",
+      "CAS_Valid": true,
+      "Raw_SMILES": "C(C(F)(F)F)OP(=O)(OCC(F)(F)F)OCC(F)(F)F",
+      "Input_Structure": "C(C(F)(F)F)OP(=O)(OCC(F)(F)F)OCC(F)(F)F",
+      "Canonical_SMILES": "O=P(OCC(F)(F)F)(OCC(F)(F)F)OCC(F)(F)F",
+      "Tautomer_Canonical_SMILES": "O=P(OCC(F)(F)F)(OCC(F)(F)F)OCC(F)(F)F",
+      "InChI": "InChI=1S/C6H6F9O4P/c7-4(8,9)1-17-20(16,18-2-5(10,11)12)19-3-6(13,14)15/h1-3H2",
+      "InChIKey": "ZMQDTYVODWKHNT-UHFFFAOYSA-N",
+      "InChIKey_Connectivity": "ZMQDTYVODWKHNT",
+      "Formula": "C6H6F9O4P",
+      "Structure_Flags": "Neutral_Single_Component",
+      "State_Detail": {
+        "fragment_count": 1,
+        "formal_charge": 0,
+        "assigned_stereo_centers": 0,
+        "unassigned_stereo_centers": 0,
+        "tautomer_canonical_smiles": "O=P(OCC(F)(F)F)(OCC(F)(F)F)OCC(F)(F)F",
+        "is_noncanonical_tautomer": false,
+        "structure_flags": [
+          "Neutral_Single_Component"
+        ],
+        "structure_flags_str": "Neutral_Single_Component"
+      }
+    },
+    "Target_Tags": "",
+    "Category_Hint": "",
+    "Notes": "",
+    "from_cache": false,
+    "Cached_At_UTC": "2026-12-01T11:01:23Z"
+  },
+  "6689fc0bee9eb4ad3ad61e8b": {
+    "status": "matched_unique",
+    "Candidate_ID": "MQ_0004",
+    "Matched_By": "Preferred_CID",
+    "PubChem_Record": {
+      "CID": 179504,
+      "Title": "1,1,1-Trifluoro-N,N-dimethylmethanesulfonamide",
+      "IUPACName": "1,1,1-trifluoro-N,N-dimethylmethanesulfonamide",
+      "MolecularFormula": "C3H6F3NO2S",
+      "PubChem_SMILES": "CN(C)S(=O)(=O)C(F)(F)F",
+      "PubChem_Connectivity_SMILES": "CN(C)S(=O)(=O)C(F)(F)F",
+      "InChI": "InChI=1S/C3H6F3NO2S/c1-7(2)10(8,9)3(4,5)6/h1-2H3",
+      "InChIKey": "GSIWUFBWQIELGP-UHFFFAOYSA-N",
+      "PubChem_URL": "https://pubchem.ncbi.nlm.nih.gov/compound/179504",
+      "Retrieved_At_UTC": "2026-12-01T11:01:25Z"
+    },
+    "Parsed": {
+      "is_valid": true,
+      "error": "",
+      "Name": "N,N-Dimethyltrifluoromethanesulfonamide",
+      "Aliases": [
+        "1,1,1-Trifluoro-N,N-dimethylmethanesulfonamide",
+        "DMTMSA",
+        "RefChem:409483",
+        "881-285-6",
+        "AI 3-10742",
+        "SCHEMBL1008667"
+      ],
+      "Aliases_Str": "1,1,1-Trifluoro-N,N-dimethylmethanesulfonamide; DMTMSA; RefChem:409483; 881-285-6; AI 3-10742; SCHEMBL1008667",
+      "CAS": "28048-17-1",
+      "CAS_Valid": true,
+      "Raw_SMILES": "CN(C)S(=O)(=O)C(F)(F)F",
+      "Input_Structure": "CN(C)S(=O)(=O)C(F)(F)F",
+      "Canonical_SMILES": "CN(C)S(=O)(=O)C(F)(F)F",
+      "Tautomer_Canonical_SMILES": "CN(C)S(=O)(=O)C(F)(F)F",
+      "InChI": "InChI=1S/C3H6F3NO2S/c1-7(2)10(8,9)3(4,5)6/h1-2H3",
+      "InChIKey": "GSIWUFBWQIELGP-UHFFFAOYSA-N",
+      "InChIKey_Connectivity": "GSIWUFBWQIELGP",
+      "Formula": "C3H6F3NO2S",
+      "Structure_Flags": "Neutral_Single_Component",
+      "State_Detail": {
+        "fragment_count": 1,
+        "formal_charge": 0,
+        "assigned_stereo_centers": 0,
+        "unassigned_stereo_centers": 0,
+        "tautomer_canonical_smiles": "CN(C)S(=O)(=O)C(F)(F)F",
+        "is_noncanonical_tautomer": false,
+        "structure_flags": [
+          "Neutral_Single_Component"
+        ],
+        "structure_flags_str": "Neutral_Single_Component"
+      }
+    },
+    "Target_Tags": "",
+    "Category_Hint": "",
+    "Notes": "",
+    "from_cache": false,
+    "Cached_At_UTC": "2026-12-01T11:01:26Z"
+  }
+}
